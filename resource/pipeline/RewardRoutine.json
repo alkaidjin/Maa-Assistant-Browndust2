@@ -3,14 +3,14 @@
         "$__mpe_code": {
             "prefix": "",
             "coordinateMode": "absolute-v1",
-            "lastSyncTime": 1795624051956,
+            "lastSyncTime": 1796318410952,
             "isModifiedExternally": false,
             "isDeleted": false,
             "filePath": "F:\\MABd2v26.09.5\\resource\\pipeline\\RewardRoutine.json",
             "savedViewport": {
-                "x": 559,
-                "y": 55,
-                "zoom": 0.47
+                "x": 1158,
+                "y": -905,
+                "zoom": 2.16
             },
             "filename": "RewardRoutine",
             "version": "v2.1.0"
@@ -188,35 +188,6 @@
         "$__mpe_code": {
             "position": {
                 "x": 4160,
-                "y": 0
-            }
-        }
-    },
-    "EnterMission": {
-        "recognition": {
-            "type": "OCR",
-            "param": {
-                "roi": [
-                    429,
-                    663,
-                    49,
-                    44
-                ],
-                "expected": "任务",
-                "threshold": 0.6
-            }
-        },
-        "action": {
-            "type": "Click"
-        },
-        "post_delay": 1500,
-        "next": [
-            "MissionMark",
-            "StartPassport"
-        ],
-        "$__mpe_code": {
-            "position": {
-                "x": 780,
                 "y": 0
             }
         }
@@ -494,72 +465,6 @@
             }
         }
     },
-    "MissionBack": {
-        "max_hit": 2,
-        "recognition": {
-            "type": "OCR",
-            "param": {
-                "roi": [
-                    530,
-                    640,
-                    200,
-                    40
-                ],
-                "expected": [
-                    "点击",
-                    "画面",
-                    "即可",
-                    "返回"
-                ],
-                "threshold": 0.6
-            }
-        },
-        "action": {
-            "type": "Click"
-        },
-        "post_delay": 1500,
-        "next": [
-            "MissionBack",
-            "MissionMark",
-            "每日任务奖励领取",
-            "StartPassport"
-        ],
-        "$__mpe_code": {
-            "position": {
-                "x": 1375,
-                "y": 44
-            }
-        }
-    },
-    "MissionMark": {
-        "max_hit": 3,
-        "recognition": {
-            "type": "TemplateMatch",
-            "param": {
-                "roi": [
-                    260,
-                    70,
-                    50,
-                    150
-                ],
-                "template": "Mission/ExclamationMark.png",
-                "threshold": 0.7
-            }
-        },
-        "action": {
-            "type": "Click"
-        },
-        "post_delay": 1500,
-        "next": [
-            "全部获得"
-        ],
-        "$__mpe_code": {
-            "position": {
-                "x": 1097,
-                "y": 20
-            }
-        }
-    },
     "PassportClick1": {
         "recognition": {
             "type": "OCR",
@@ -669,17 +574,6 @@
         "$__mpe_code": {
             "position": {
                 "x": 2860,
-                "y": 0
-            }
-        }
-    },
-    "RewardStage1_Daily": {
-        "next": [
-            "StartMission"
-        ],
-        "$__mpe_code": {
-            "position": {
-                "x": 260,
                 "y": 0
             }
         }
@@ -880,18 +774,6 @@
             }
         }
     },
-    "StartMission": {
-        "next": [
-            "EnterMission",
-            "[JumpBack]StartGame"
-        ],
-        "$__mpe_code": {
-            "position": {
-                "x": 520,
-                "y": 0
-            }
-        }
-    },
     "StartPassport": {
         "next": [
             "EnterPassport",
@@ -899,19 +781,19 @@
         ],
         "$__mpe_code": {
             "position": {
-                "x": 1817,
-                "y": -2
+                "x": 1513,
+                "y": -71
             }
         }
     },
     "StartRewardRoutine": {
         "next": [
-            "RewardStage1_Daily"
+            "StartPassport"
         ],
         "$__mpe_code": {
             "position": {
-                "x": 0,
-                "y": 0
+                "x": 707,
+                "y": -84
             }
         }
     },
@@ -1100,34 +982,6 @@
             }
         }
     },
-    "全部获得": {
-        "recognition": {
-            "type": "OCR",
-            "param": {
-                "roi": [
-                    1085,
-                    660,
-                    75,
-                    20
-                ],
-                "expected": "全部获得",
-                "threshold": 0.6
-            }
-        },
-        "action": {
-            "type": "Click"
-        },
-        "post_delay": 2000,
-        "next": [
-            "MissionBack"
-        ],
-        "$__mpe_code": {
-            "position": {
-                "x": 1185,
-                "y": -307
-            }
-        }
-    },
     "往上滑动": {
         "max_hit": 3,
         "action": {
@@ -1169,7 +1023,10 @@
                 "template": [
                     "Event/ERTIP.png"
                 ],
-                "green_mask": true
+                "green_mask": true,
+                "threshold": [
+                    0.65
+                ]
             }
         },
         "action": {
@@ -1195,17 +1052,6 @@
             "position": {
                 "x": -489,
                 "y": 393
-            }
-        }
-    },
-    "每日任务奖励领取": {
-        "next": [
-            "StartPassport"
-        ],
-        "$__mpe_code": {
-            "position": {
-                "x": 1651,
-                "y": 211
             }
         }
     },
@@ -1241,13 +1087,14 @@
         "action": {
             "type": "Click"
         },
+        "post_delay": 1500,
         "next": [
             "解锁1000钻档位奖励_2"
         ],
         "$__mpe_code": {
             "position": {
-                "x": 3634,
-                "y": -360
+                "x": 3711,
+                "y": -452
             }
         }
     },
@@ -1272,10 +1119,11 @@
         "action": {
             "type": "Click"
         },
+        "post_delay": 3000,
         "$__mpe_code": {
             "position": {
-                "x": 3894,
-                "y": -360
+                "x": 3960,
+                "y": -450
             }
         }
     },

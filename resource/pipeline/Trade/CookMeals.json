@@ -46,17 +46,17 @@
             "type": "TemplateMatch",
             "param": {
                 "roi": [
-                    217,
-                    72,
-                    71,
-                    61
+                    535,
+                    636,
+                    67,
+                    59
                 ],
                 "template": [
                     "Absorb/P.png"
                 ],
                 "green_mask": true,
                 "threshold": [
-                    0.6
+                    0.75
                 ]
             }
         },
@@ -65,8 +65,7 @@
         },
         "post_delay": 1500,
         "next": [
-            "EnterSquare_Cook",
-            "CHooseCrad_Cook"
+            "切换生活玩法卡带_Cook"
         ],
         "$__mpe_code": {
             "position": {
@@ -129,13 +128,185 @@
     "CookMeals_Start": {
         "focus": "料理制作入口：主界面→经营管理→餐厅→料理列表，逐道制作15道高价值料理",
         "next": [
-            "Cook_EnterOperating",
+            "进入每日结算_Cook",
             "[JumpBack]StartGame"
         ],
         "$__mpe_code": {
             "position": {
                 "x": -1221,
                 "y": 2720
+            }
+        }
+    },
+    "进入每日结算_Cook": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    81,
+                    192,
+                    58,
+                    18
+                ],
+                "expected": [
+                    "每日结算",
+                    "每日",
+                    "结算"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    110,
+                    171,
+                    1,
+                    1
+                ]
+            }
+        },
+        "post_delay": 4500,
+        "next": [
+            "进入每日结算_Cook",
+            "每日结算页检查点_Cook"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 0,
+                "y": -260
+            }
+        }
+    },
+    "每日结算页检查点_Cook": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    188,
+                    21,
+                    89,
+                    26
+                ],
+                "expected": [
+                    "每日结算",
+                    "每日",
+                    "结算"
+                ]
+            }
+        },
+        "post_delay": 3000,
+        "next": [
+            "点击挑战玩法页_Cook"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 160,
+                "y": -260
+            }
+        }
+    },
+    "点击挑战玩法页_Cook": {
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    116,
+                    165,
+                    1,
+                    1
+                ]
+            }
+        },
+        "repeat": 2,
+        "repeat_delay": 1500,
+        "next": [
+            "前往镜中之战_Cook"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 320,
+                "y": -260
+            }
+        }
+    },
+    "前往镜中之战_Cook": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    198,
+                    79,
+                    69,
+                    22
+                ],
+                "expected": [
+                    "镜中之战"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    1146,
+                    103,
+                    1,
+                    1
+                ]
+            }
+        },
+        "post_delay": 3000,
+        "next": [
+            "前往镜中之战_Cook",
+            "CHooseCrad_Cook"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 480,
+                "y": -260
+            }
+        }
+    },
+    "切换生活玩法卡带_Cook": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    834,
+                    542,
+                    96,
+                    26
+                ],
+                "expected": [
+                    "生活玩法",
+                    "生活",
+                    "玩法",
+                    "游戏卡带"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    882,
+                    556,
+                    1,
+                    1
+                ]
+            }
+        },
+        "repeat": 2,
+        "repeat_delay": 1500,
+        "next": [
+            "EnterSquare_Cook",
+            "切换生活玩法卡带_Cook"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 640,
+                "y": -260
             }
         }
     },
@@ -208,83 +379,6 @@
             "position": {
                 "x": 2437,
                 "y": 2987
-            }
-        }
-    },
-    "Cook_EnterOperating": {
-        "max_hit": 3,
-        "recognition": {
-            "type": "OCR",
-            "param": {
-                "roi": [
-                    75,
-                    185,
-                    70,
-                    40
-                ],
-                "expected": [
-                    "经营",
-                    "管理"
-                ],
-                "threshold": 0.5
-            }
-        },
-        "pre_delay": 3000,
-        "action": {
-            "type": "Click",
-            "param": {
-                "target": [
-                    110,
-                    170,
-                    1,
-                    1
-                ]
-            }
-        },
-        "repeat": 2,
-        "post_delay": 4500,
-        "focus": "点击经营管理入口",
-        "next": [
-            "Cook_EnterRestaurant"
-        ],
-        "$__mpe_code": {
-            "position": {
-                "x": -1014,
-                "y": 3010
-            }
-        }
-    },
-    "Cook_EnterRestaurant": {
-        "recognition": {
-            "type": "OCR",
-            "param": {
-                "roi": [
-                    738,
-                    159,
-                    84,
-                    55
-                ],
-                "expected": [
-                    "立刻前往",
-                    "立刻",
-                    "前往"
-                ],
-                "threshold": 0.4
-            }
-        },
-        "action": {
-            "type": "Click"
-        },
-        "timeout": 12000,
-        "focus": "点击立刻前往进入餐厅",
-        "next": [
-            "CHooseCrad_Cook",
-            "[JumpBack]魔兽赛季奖励确认_3"
-        ],
-        "$__mpe_code": {
-            "position": {
-                "x": -759,
-                "y": 3001
             }
         }
     },

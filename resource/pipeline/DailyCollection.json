@@ -1,0 +1,1313 @@
+{
+    "$__mpe_config_DailyCollection": {
+        "$__mpe_code": {
+            "prefix": "",
+            "coordinateMode": "absolute-v1",
+            "lastSyncTime": 1796386799541,
+            "isModifiedExternally": false,
+            "isDeleted": false,
+            "filePath": "F:\\MABd2v26.09.5\\resource\\pipeline\\DailyCollection.json",
+            "savedViewport": {
+                "x": -4200,
+                "y": 421,
+                "zoom": 0.79
+            },
+            "filename": "DailyCollection",
+            "version": "v2.1.0"
+        }
+    },
+    "$__mpe_external_StartGame_DailyCollection": {
+        "$__mpe_code": {
+            "position": {
+                "x": 7196,
+                "y": -240
+            }
+        }
+    },
+    "一键进行": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    1026,
+                    669,
+                    109,
+                    29
+                ],
+                "expected": [
+                    "一键进行",
+                    "一键",
+                    "进行"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_delay": 1000,
+        "next": [
+            "确认奖励_一键每日"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 6563,
+                "y": -30
+            }
+        }
+    },
+    "光明洞穴入口": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    426,
+                    474,
+                    55,
+                    15
+                ],
+                "expected": [
+                    "光明洞穴"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "repeat": 2,
+        "repeat_delay": 1500,
+        "next": [
+            "确认洞穴副本"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 5639,
+                "y": 211
+            }
+        }
+    },
+    "刷史莱姆入口": {
+        "next": [
+            "选择史莱姆王国"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 2204,
+                "y": 492
+            }
+        }
+    },
+    "刷哥布林入口": {
+        "next": [
+            "选择哥布林遗迹"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 2225,
+                "y": 141
+            }
+        }
+    },
+    "刷第7章入口": {
+        "next": [
+            "狩猎场选择"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 2234,
+                "y": -658
+            }
+        }
+    },
+    "刷第9章入口": {
+        "next": [
+            "狩猎场选择_2"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 2228,
+                "y": -224
+            }
+        }
+    },
+    "史莱姆王国极难": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    809,
+                    348,
+                    30,
+                    15
+                ],
+                "expected": [
+                    "极难"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "repeat": 2,
+        "repeat_delay": 1500,
+        "next": [
+            "确认史莱姆极难"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 2744,
+                "y": 488
+            }
+        }
+    },
+    "哥布林遗迹极难": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    809,
+                    348,
+                    30,
+                    15
+                ],
+                "expected": [
+                    "极难"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "repeat": 2,
+        "repeat_delay": 1500,
+        "next": [
+            "确认哥布林极难"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 2745,
+                "y": 141
+            }
+        }
+    },
+    "圣石极难难度": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    808,
+                    210,
+                    31,
+                    16
+                ],
+                "expected": [
+                    "极难"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "repeat": 2,
+        "repeat_delay": 1500,
+        "next": [
+            "滑动一次到顶部_圣石"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 4782,
+                "y": -92
+            }
+        }
+    },
+    "圣石洞穴设置页": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    580,
+                    169,
+                    77,
+                    20
+                ],
+                "expected": [
+                    "圣石洞穴"
+                ]
+            }
+        },
+        "next": [
+            "圣石极难难度"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 4521,
+                "y": -96
+            }
+        }
+    },
+    "每日结算任务入口": {
+        "next": [
+            "进入每日结算",
+            "[JumpBack]StartGame"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 1178,
+                "y": -327
+            }
+        }
+    },
+    "每日结算页检查点": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    188,
+                    21,
+                    89,
+                    26
+                ],
+                "expected": [
+                    "每日结算",
+                    "每日",
+                    "结算"
+                ]
+            }
+        },
+        "on_error": [
+            "StartGame"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 1712,
+                "y": -187
+            }
+        }
+    },
+    "水之洞穴入口": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    425,
+                    340,
+                    58,
+                    18
+                ],
+                "expected": [
+                    "水之洞穴"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "repeat": 2,
+        "repeat_delay": 1500,
+        "next": [
+            "确认洞穴副本"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 5638,
+                "y": -99
+            }
+        }
+    },
+    "滑动一次到顶部_圣石": {
+        "action": {
+            "type": "Swipe",
+            "param": {
+                "begin": [
+                    451,
+                    316,
+                    1,
+                    1
+                ],
+                "end": [
+                    [
+                        451,
+                        450,
+                        1,
+                        1
+                    ]
+                ],
+                "end_hold": [
+                    500
+                ]
+            }
+        },
+        "$__mpe_code": {
+            "position": {
+                "x": 5053,
+                "y": -86
+            }
+        }
+    },
+    "火之洞穴入口": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    426,
+                    274,
+                    54,
+                    16
+                ],
+                "expected": [
+                    "火之洞穴"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "repeat": 2,
+        "repeat_delay": 1500,
+        "next": [
+            "确认洞穴副本"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 5344,
+                "y": -97
+            }
+        }
+    },
+    "狩猎场极难难度": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    808,
+                    210,
+                    32,
+                    18
+                ],
+                "expected": [
+                    "极难"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "repeat": 2,
+        "repeat_delay": 1500,
+        "next": [
+            "狩猎场选择副本_滑到最底"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 2761,
+                "y": -659
+            }
+        }
+    },
+    "狩猎场极难难度_2": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    808,
+                    210,
+                    32,
+                    18
+                ],
+                "expected": [
+                    "极难"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "repeat": 2,
+        "repeat_delay": 1500,
+        "next": [
+            "狩猎场选择副本_滑到最底_2"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 2765,
+                "y": -251
+            }
+        }
+    },
+    "狩猎场选择": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    198,
+                    79,
+                    52,
+                    20
+                ],
+                "expected": [
+                    "狩猎场",
+                    "猎场",
+                    "狩猎"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    462,
+                    118,
+                    1,
+                    1
+                ]
+            }
+        },
+        "post_delay": 4500,
+        "next": [
+            "狩猎场极难难度",
+            "狩猎完成检查点",
+            "狩猎场选择"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 2500,
+                "y": -658
+            }
+        }
+    },
+    "狩猎场选择_2": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    198,
+                    79,
+                    52,
+                    20
+                ],
+                "expected": [
+                    "狩猎场",
+                    "猎场",
+                    "狩猎"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    462,
+                    118,
+                    1,
+                    1
+                ]
+            }
+        },
+        "post_delay": 4500,
+        "next": [
+            "狩猎场极难难度_2",
+            "狩猎完成检查点",
+            "狩猎场选择_2"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 2497,
+                "y": -251
+            }
+        }
+    },
+    "狩猎场选择副本_滑到最底": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    589,
+                    169,
+                    57,
+                    21
+                ],
+                "expected": [
+                    "狩猎场",
+                    "狩猎"
+                ]
+            }
+        },
+        "action": {
+            "type": "Swipe",
+            "param": {
+                "begin": [
+                    470,
+                    450,
+                    1,
+                    1
+                ],
+                "end": [
+                    [
+                        470,
+                        283,
+                        1,
+                        1
+                    ]
+                ],
+                "end_hold": [
+                    500
+                ]
+            }
+        },
+        "repeat": 3,
+        "repeat_delay": 1500,
+        "next": [
+            "选择第7章"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 3014,
+                "y": -664
+            }
+        }
+    },
+    "狩猎场选择副本_滑到最底_2": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    589,
+                    169,
+                    57,
+                    21
+                ],
+                "expected": [
+                    "狩猎场",
+                    "狩猎"
+                ]
+            }
+        },
+        "action": {
+            "type": "Swipe",
+            "param": {
+                "begin": [
+                    470,
+                    450,
+                    1,
+                    1
+                ],
+                "end": [
+                    [
+                        470,
+                        283,
+                        1,
+                        1
+                    ]
+                ],
+                "end_hold": [
+                    500
+                ]
+            }
+        },
+        "repeat": 3,
+        "repeat_delay": 1500,
+        "next": [
+            "选择第9章"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 3015,
+                "y": -240
+            }
+        }
+    },
+    "确认史莱姆极难": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    700,
+                    403,
+                    29,
+                    14
+                ],
+                "expected": [
+                    "确认"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_delay": 4500,
+        "next": [
+            "确认史莱姆极难",
+            "设置史莱姆为MAX"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 3287,
+                "y": 493
+            }
+        }
+    },
+    "确认哥布林极难": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    700,
+                    403,
+                    29,
+                    14
+                ],
+                "expected": [
+                    "确认"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_delay": 4500,
+        "next": [
+            "确认哥布林极难",
+            "设置哥布林为MAX"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 3282,
+                "y": 166
+            }
+        }
+    },
+    "确认奖励_一键每日": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    582,
+                    203,
+                    115,
+                    41
+                ],
+                "expected": [
+                    "REWARD"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click",
+            "param": {
+                "target_offset": [
+                    46,
+                    416,
+                    -105,
+                    -30
+                ]
+            }
+        },
+        "repeat_delay": 1500,
+        "next": [
+            "确认奖励_一键每日",
+            "StartGame"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 6845,
+                "y": -34
+            }
+        }
+    },
+    "确认洞穴副本": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    699,
+                    539,
+                    30,
+                    16
+                ],
+                "expected": [
+                    "确认"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_delay": 4500,
+        "next": [
+            "确认洞穴副本",
+            "设置洞穴次数为MAX"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 5979,
+                "y": -33
+            }
+        }
+    },
+    "确认狩猎场副本": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    697,
+                    539,
+                    34,
+                    17
+                ],
+                "expected": [
+                    "确认"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_delay": 4500,
+        "next": [
+            "确认狩猎场副本",
+            "设置狩猎场次数为MAX"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 3603,
+                "y": -371
+            }
+        }
+    },
+    "自动刷取最少圣石入口": {
+        "recognition": {
+            "type": "Custom",
+            "param": {
+                "custom_recognition": "LeastRockPicker",
+                "custom_recognition_param": {
+                    "attempts": 3,
+                    "interval_ms": 600,
+                    "rows": [
+                        {
+                            "label": "火",
+                            "node": "火之洞穴入口",
+                            "roi": [
+                                1136,
+                                56,
+                                55,
+                                20
+                            ]
+                        },
+                        {
+                            "label": "水",
+                            "node": "水之洞穴入口",
+                            "roi": [
+                                1136,
+                                84,
+                                55,
+                                20
+                            ]
+                        },
+                        {
+                            "label": "风",
+                            "node": "风之洞穴入口",
+                            "roi": [
+                                1136,
+                                112,
+                                55,
+                                20
+                            ]
+                        },
+                        {
+                            "label": "光",
+                            "node": "光明洞穴入口",
+                            "roi": [
+                                1136,
+                                140,
+                                55,
+                                20
+                            ]
+                        },
+                        {
+                            "label": "暗",
+                            "node": "黑暗洞穴入口_滑动",
+                            "roi": [
+                                1136,
+                                168,
+                                55,
+                                20
+                            ]
+                        }
+                    ],
+                    "settle_ms": 800
+                }
+            }
+        },
+        "$__mpe_code": {
+            "position": {
+                "x": 5337,
+                "y": -318
+            }
+        }
+    },
+    "设置史莱姆为MAX": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    1048,
+                    267,
+                    64,
+                    22
+                ],
+                "expected": [
+                    "MAX"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "repeat": 2,
+        "repeat_delay": 1500,
+        "next": [
+            "设置圣石刷取"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 3554,
+                "y": 493
+            }
+        }
+    },
+    "设置哥布林为MAX": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    1048,
+                    187,
+                    64,
+                    22
+                ],
+                "expected": [
+                    "MAX"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "repeat": 2,
+        "repeat_delay": 1500,
+        "next": [
+            "设置圣石刷取"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 3553,
+                "y": 166
+            }
+        }
+    },
+    "设置圣石刷取": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    200,
+                    319,
+                    67,
+                    20
+                ],
+                "expected": [
+                    "圣石",
+                    "洞穴"
+                ],
+                "threshold": 0.6
+            }
+        },
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    461,
+                    359,
+                    1,
+                    1
+                ]
+            }
+        },
+        "post_delay": 4500,
+        "next": [
+            "圣石洞穴设置页",
+            "狩猎完成检查点",
+            "设置圣石刷取"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 4244,
+                "y": -100
+            }
+        }
+    },
+    "设置洞穴次数为MAX": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    1050,
+                    349,
+                    60,
+                    20
+                ],
+                "expected": [
+                    "MAX"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "repeat": 2,
+        "repeat_delay": 1500,
+        "next": [
+            "一键进行"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 6274,
+                "y": -42
+            }
+        }
+    },
+    "设置狩猎场次数为MAX": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    1046,
+                    105,
+                    68,
+                    24
+                ],
+                "expected": [
+                    "MAX"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "repeat": 2,
+        "repeat_delay": 1500,
+        "next": [
+            "设置圣石刷取"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 3882,
+                "y": -372
+            }
+        }
+    },
+    "进入每日结算": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    81,
+                    192,
+                    58,
+                    18
+                ],
+                "expected": [
+                    "每日结算",
+                    "每日",
+                    "结算"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    110,
+                    171,
+                    1,
+                    1
+                ]
+            }
+        },
+        "post_delay": 4500,
+        "next": [
+            "进入每日结算",
+            "每日结算页检查点"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 1448,
+                "y": -184
+            }
+        }
+    },
+    "选择史莱姆王国": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    200,
+                    240,
+                    80,
+                    20
+                ],
+                "expected": [
+                    "史莱姆王国",
+                    "史莱姆",
+                    "王国"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    461,
+                    279,
+                    1,
+                    1
+                ]
+            }
+        },
+        "post_delay": 4500,
+        "next": [
+            "史莱姆王国极难",
+            "狩猎完成检查点",
+            "选择史莱姆王国"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 2480,
+                "y": 504
+            }
+        }
+    },
+    "选择哥布林遗迹": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    198,
+                    159,
+                    83,
+                    20
+                ],
+                "expected": [
+                    "哥布林遗迹",
+                    "哥布林",
+                    "遗迹"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    461,
+                    199,
+                    1,
+                    1
+                ]
+            }
+        },
+        "post_delay": 4500,
+        "next": [
+            "哥布林遗迹极难",
+            "狩猎完成检查点",
+            "选择哥布林遗迹"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 2485,
+                "y": 141
+            }
+        }
+    },
+    "选择第7章": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    437,
+                    272,
+                    71,
+                    20
+                ],
+                "expected": [
+                    "蜥蜴人祭坛",
+                    "蜥蜴人",
+                    "祭坛"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "repeat": 2,
+        "repeat_delay": 500,
+        "next": [
+            "确认狩猎场副本"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 3275,
+                "y": -660
+            }
+        }
+    },
+    "选择第9章": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    438,
+                    406,
+                    81,
+                    19
+                ],
+                "expected": [
+                    "守山人休息处",
+                    "守山人",
+                    "休息"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "repeat": 2,
+        "repeat_delay": 500,
+        "next": [
+            "确认狩猎场副本"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 3278,
+                "y": -234
+            }
+        }
+    },
+    "风之洞穴入口": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    425,
+                    407,
+                    56,
+                    18
+                ],
+                "expected": [
+                    "风之洞穴"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "repeat": 2,
+        "repeat_delay": 1500,
+        "next": [
+            "确认洞穴副本"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 5347,
+                "y": 206
+            }
+        }
+    },
+    "黑暗洞穴入口": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    426,
+                    474,
+                    55,
+                    15
+                ],
+                "expected": [
+                    "黑暗洞穴"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "repeat": 2,
+        "repeat_delay": 1500,
+        "next": [
+            "确认洞穴副本"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 5638,
+                "y": 507
+            }
+        }
+    },
+    "黑暗洞穴入口_滑动": {
+        "action": {
+            "type": "Swipe",
+            "param": {
+                "begin": [
+                    451,
+                    451,
+                    1,
+                    1
+                ],
+                "end": [
+                    [
+                        451,
+                        318,
+                        1,
+                        1
+                    ]
+                ],
+                "end_hold": [
+                    500
+                ]
+            }
+        },
+        "next": [
+            "黑暗洞穴入口"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 5351,
+                "y": 502
+            }
+        }
+    },
+    "狩猎完成检查点": {
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "roi": [
+                    1148,
+                    77,
+                    56,
+                    296
+                ],
+                "template": [
+                    "Mission/Compete.png"
+                ]
+            }
+        },
+        "post_delay": 3000,
+        "next": [
+            "一键进行"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 6272,
+                "y": 294
+            }
+        }
+    }
+}

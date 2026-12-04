@@ -3,14 +3,14 @@
         "$__mpe_code": {
             "prefix": "",
             "coordinateMode": "absolute-v1",
-            "lastSyncTime": 1793670521771,
+            "lastSyncTime": 1796373855613,
             "isModifiedExternally": false,
             "isDeleted": false,
             "filePath": "F:\\MABd2v26.09.5\\resource\\pipeline\\Trade\\RebuildTradeFavorites_Entry.json",
             "savedViewport": {
-                "x": -1031,
-                "y": 190,
-                "zoom": 1.11
+                "x": 58,
+                "y": 197,
+                "zoom": 0.53
             },
             "filename": "RebuildTradeFavorites_Entry",
             "version": "v2.1.0"
@@ -35,8 +35,8 @@
     "$__mpe_external_魔兽赛季奖励确认_3_RebuildTradeFavorites_Entry": {
         "$__mpe_code": {
             "position": {
-                "x": 960,
-                "y": 750
+                "x": 1277,
+                "y": 667
             }
         }
     },
@@ -149,17 +149,17 @@
             "type": "TemplateMatch",
             "param": {
                 "roi": [
-                    217,
-                    72,
-                    71,
-                    61
+                    535,
+                    636,
+                    67,
+                    59
                 ],
                 "template": [
                     "Absorb/P.png"
                 ],
                 "green_mask": true,
                 "threshold": [
-                    0.6
+                    0.75
                 ]
             }
         },
@@ -168,87 +168,12 @@
         },
         "post_delay": 1500,
         "next": [
-            "RTF_EnterSquare"
+            "切换生活玩法卡带"
         ],
         "$__mpe_code": {
             "position": {
-                "x": 960,
-                "y": 285
-            }
-        }
-    },
-    "RTF_EnterOperating": {
-        "max_hit": 2,
-        "recognition": {
-            "type": "OCR",
-            "param": {
-                "roi": [
-                    75,
-                    185,
-                    70,
-                    40
-                ],
-                "expected": [
-                    "经营",
-                    "管理"
-                ],
-                "threshold": 0.5
-            }
-        },
-        "pre_delay": 1500,
-        "action": {
-            "type": "Click",
-            "param": {
-                "target": [
-                    110,
-                    170,
-                    1,
-                    1
-                ]
-            }
-        },
-        "repeat": 2,
-        "post_delay": 4500,
-        "next": [
-            "RTF_EnterRestaurant"
-        ],
-        "$__mpe_code": {
-            "position": {
-                "x": 320,
-                "y": 317
-            }
-        }
-    },
-    "RTF_EnterRestaurant": {
-        "recognition": {
-            "type": "OCR",
-            "param": {
-                "roi": [
-                    738,
-                    159,
-                    84,
-                    55
-                ],
-                "expected": [
-                    "立刻前往",
-                    "立刻",
-                    "前往"
-                ],
-                "threshold": 0.4
-            }
-        },
-        "action": {
-            "type": "Click"
-        },
-        "post_delay": 7500,
-        "next": [
-            "RTF_CHooseCrad",
-            "[JumpBack]魔兽赛季奖励确认_3"
-        ],
-        "$__mpe_code": {
-            "position": {
-                "x": 640,
-                "y": 371
+                "x": 734,
+                "y": 302
             }
         }
     },
@@ -285,8 +210,8 @@
         ],
         "$__mpe_code": {
             "position": {
-                "x": 1255,
-                "y": 282
+                "x": 1337,
+                "y": 252
             }
         }
     },
@@ -454,9 +379,9 @@
     "RTF_Start": {
         "focus": "Entry: rebuild 48 resale-item favorites, every cartridge (inverse color click).",
         "next": [
-            "RTF_EnterOperating",
             "RTF_OnSquare_1",
             "RTF_OnSquare_2",
+            "进入每日结算_RTF",
             "[JumpBack]StartGame"
         ],
         "$__mpe_code": {
@@ -503,6 +428,178 @@
             "position": {
                 "x": 2538,
                 "y": 371
+            }
+        }
+    },
+    "前往镜中之战_RTF": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    198,
+                    79,
+                    69,
+                    22
+                ],
+                "expected": [
+                    "镜中之战"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    1146,
+                    103,
+                    1,
+                    1
+                ]
+            }
+        },
+        "post_delay": 3000,
+        "next": [
+            "前往镜中之战_RTF",
+            "RTF_CHooseCrad"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 822,
+                "y": -98
+            }
+        }
+    },
+    "每日结算页检查点_RTF": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    188,
+                    21,
+                    89,
+                    26
+                ],
+                "expected": [
+                    "每日结算",
+                    "每日",
+                    "结算"
+                ]
+            }
+        },
+        "post_delay": 3000,
+        "next": [
+            "点击挑战玩法页_RTF"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 302,
+                "y": -98
+            }
+        }
+    },
+    "点击挑战玩法页_RTF": {
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    116,
+                    165,
+                    1,
+                    1
+                ]
+            }
+        },
+        "repeat": 2,
+        "repeat_delay": 1500,
+        "next": [
+            "前往镜中之战_RTF"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 562,
+                "y": -98
+            }
+        }
+    },
+    "进入每日结算_RTF": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    81,
+                    192,
+                    58,
+                    18
+                ],
+                "expected": [
+                    "每日结算",
+                    "每日",
+                    "结算"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    110,
+                    171,
+                    1,
+                    1
+                ]
+            }
+        },
+        "post_delay": 4500,
+        "next": [
+            "进入每日结算_RTF",
+            "每日结算页检查点_RTF"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 34,
+                "y": -98
+            }
+        }
+    },
+    "切换生活玩法卡带": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    834,
+                    542,
+                    96,
+                    26
+                ],
+                "expected": [
+                    "生活玩法",
+                    "生活",
+                    "玩法",
+                    "游戏卡带"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    882,
+                    556,
+                    1,
+                    1
+                ]
+            }
+        },
+        "repeat": 2,
+        "repeat_delay": 1500,
+        "next": [
+            "RTF_EnterSquare",
+            "切换生活玩法卡带"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 1045,
+                "y": 311
             }
         }
     }

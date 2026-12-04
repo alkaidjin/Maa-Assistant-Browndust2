@@ -3,17 +3,17 @@
         "$__mpe_code": {
             "prefix": "",
             "coordinateMode": "absolute-v1",
-            "lastSyncTime": 1791625526496,
+            "lastSyncTime": 1796381116846,
             "isModifiedExternally": false,
             "isDeleted": false,
             "filePath": "F:\\MABd2v26.09.5\\resource\\pipeline\\AbsorpAssemble.json",
             "savedViewport": {
-                "x": 2137,
-                "y": 1406,
-                "zoom": 1.5
+                "x": 2040,
+                "y": 815,
+                "zoom": 0.92
             },
             "filename": "AbsorpAssemble",
-            "version": "v2.0.6"
+            "version": "v2.1.0"
         }
     },
     "$__mpe_external_StartGame_AbsorpAssemble": {
@@ -21,14 +21,6 @@
             "position": {
                 "x": 3046,
                 "y": 952
-            }
-        }
-    },
-    "$__mpe_external_魔兽赛季奖励确认_3_AbsorpAssemble": {
-        "$__mpe_code": {
-            "position": {
-                "x": -841,
-                "y": -936
             }
         }
     },
@@ -161,8 +153,8 @@
         ],
         "$__mpe_code": {
             "position": {
-                "x": -2150,
-                "y": -563
+                "x": -2283,
+                "y": -564
             }
         }
     },
@@ -192,8 +184,8 @@
         ],
         "$__mpe_code": {
             "position": {
-                "x": -1900,
-                "y": -563
+                "x": -2037,
+                "y": -580
             }
         }
     },
@@ -204,8 +196,8 @@
         "rate_limit": 0,
         "$__mpe_code": {
             "position": {
-                "x": -1900,
-                "y": -300
+                "x": -2292,
+                "y": -200
             }
         }
     },
@@ -274,41 +266,6 @@
             }
         }
     },
-    "CHooseCrad_AA": {
-        "max_hit": 2,
-        "recognition": {
-            "type": "TemplateMatch",
-            "param": {
-                "roi": [
-                    217,
-                    72,
-                    71,
-                    61
-                ],
-                "template": [
-                    "Absorb/P.png"
-                ],
-                "green_mask": true,
-                "threshold": [
-                    0.6
-                ]
-            }
-        },
-        "action": {
-            "type": "Click"
-        },
-        "post_delay": 1500,
-        "next": [
-            "第七章4",
-            "CHooseCrad_AA"
-        ],
-        "$__mpe_code": {
-            "position": {
-                "x": -856,
-                "y": -833
-            }
-        }
-    },
     "Call": {
         "recognition": {
             "type": "TemplateMatch",
@@ -339,90 +296,6 @@
             "position": {
                 "x": 2708,
                 "y": -327
-            }
-        }
-    },
-    "EnterOperating_AA": {
-        "max_hit": 2,
-        "recognition": {
-            "type": "OCR",
-            "param": {
-                "roi": [
-                    75,
-                    185,
-                    70,
-                    40
-                ],
-                "expected": [
-                    "经营",
-                    "管理"
-                ],
-                "threshold": 0.5
-            }
-        },
-        "pre_delay": 1500,
-        "action": {
-            "type": "Click",
-            "param": {
-                "target": [
-                    110,
-                    170,
-                    1,
-                    1
-                ]
-            }
-        },
-        "repeat": 2,
-        "post_delay": 4500,
-        "next": [
-            "EnterRestaurant_AA"
-        ],
-        "$__mpe_code": {
-            "position": {
-                "x": -1450,
-                "y": -804
-            }
-        }
-    },
-    "EnterRestaurant_AA": {
-        "recognition": {
-            "type": "OCR",
-            "param": {
-                "roi": [
-                    738,
-                    159,
-                    84,
-                    55
-                ],
-                "expected": [
-                    "立刻前往",
-                    "立刻",
-                    "前往"
-                ],
-                "threshold": 0.4
-            }
-        },
-        "action": {
-            "type": "Click",
-            "param": {
-                "target": [
-                    774,
-                    187,
-                    1,
-                    1
-                ]
-            }
-        },
-        "repeat": 2,
-        "timeout": 12000,
-        "next": [
-            "[JumpBack]魔兽赛季奖励确认_3",
-            "CHooseCrad_AA"
-        ],
-        "$__mpe_code": {
-            "position": {
-                "x": -1169,
-                "y": -854
             }
         }
     },
@@ -525,12 +398,12 @@
     },
     "StartAbsorpAssemble": {
         "next": [
-            "EnterOperating_AA",
+            "进入每日结算_AA1",
             "[JumpBack]StartGame"
         ],
         "$__mpe_code": {
             "position": {
-                "x": -1735,
+                "x": -1779,
                 "y": -730
             }
         }
@@ -813,6 +686,44 @@
             "position": {
                 "x": -134,
                 "y": 1782
+            }
+        }
+    },
+    "前往镜中之战_AA1": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    198,
+                    79,
+                    69,
+                    22
+                ],
+                "expected": [
+                    "镜中之战"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    1146,
+                    103,
+                    1,
+                    1
+                ]
+            }
+        },
+        "post_delay": 3000,
+        "next": [
+            "前往镜中之战_AA1",
+            "镜中之战卡带切换P_AA1"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": -991,
+                "y": -503
             }
         }
     },
@@ -1160,6 +1071,34 @@
             }
         }
     },
+    "每日结算页检查点_AA1": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    188,
+                    21,
+                    89,
+                    26
+                ],
+                "expected": [
+                    "每日结算",
+                    "每日",
+                    "结算"
+                ]
+            }
+        },
+        "post_delay": 3000,
+        "next": [
+            "点击挑战玩法页_AA1"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": -1470,
+                "y": -503
+            }
+        }
+    },
     "火片": {
         "max_hit": 1,
         "recognition": {
@@ -1239,6 +1178,30 @@
             }
         }
     },
+    "点击挑战玩法页_AA1": {
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    116,
+                    165,
+                    1,
+                    1
+                ]
+            }
+        },
+        "repeat": 2,
+        "repeat_delay": 1500,
+        "next": [
+            "前往镜中之战_AA1"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": -1227,
+                "y": -505
+            }
+        }
+    },
     "第9章": {
         "max_hit": 1,
         "recognition": {
@@ -1286,13 +1249,15 @@
             "type": "OCR",
             "param": {
                 "roi": [
-                    296,
-                    572,
-                    101,
-                    29
+                    439,
+                    543,
+                    80,
+                    26
                 ],
                 "expected": [
-                    "剧情游戏卡"
+                    "剧情游戏卡",
+                    "剧情",
+                    "游戏卡"
                 ]
             }
         },
@@ -1300,14 +1265,15 @@
             "type": "Click",
             "param": {
                 "target": [
-                    340,
-                    584
+                    481,
+                    555,
+                    1,
+                    1
                 ]
             }
         },
         "repeat": 2,
-        "repeat_delay": 500,
-        "post_delay": 2000,
+        "repeat_delay": 1500,
         "next": [
             "第七章5"
         ],
@@ -1513,6 +1479,81 @@
             "position": {
                 "x": 3305,
                 "y": -714
+            }
+        }
+    },
+    "进入每日结算_AA1": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    81,
+                    192,
+                    58,
+                    18
+                ],
+                "expected": [
+                    "每日结算",
+                    "每日",
+                    "结算"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    110,
+                    171,
+                    1,
+                    1
+                ]
+            }
+        },
+        "post_delay": 4500,
+        "next": [
+            "进入每日结算_AA1",
+            "每日结算页检查点_AA1"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": -1719,
+                "y": -499
+            }
+        }
+    },
+    "镜中之战卡带切换P_AA1": {
+        "max_hit": 2,
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "roi": [
+                    538,
+                    640,
+                    62,
+                    51
+                ],
+                "template": [
+                    "Absorb/P.png"
+                ],
+                "green_mask": true,
+                "threshold": [
+                    0.75
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_delay": 1500,
+        "next": [
+            "镜中之战卡带切换P_AA1",
+            "第七章4"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": -727,
+                "y": -503
             }
         }
     }

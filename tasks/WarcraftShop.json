@@ -4,7 +4,7 @@
             "name": "赛季活动商店",
             "label": "赛季活动商店自动购买",
             "entry": "WarcraftShopSchedule",
-            "description": "魔兽追踪者活动的商店购买。",
+            "description": "魔兽追踪者活动的商店购买。\n默认优先购买UR魔兽武器以及强化材料，建议至少6000活动代币后启动任务",
             "controller": [
                 "Win32",
                 "Win32-Window",

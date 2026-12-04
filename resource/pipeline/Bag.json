@@ -3,14 +3,14 @@
         "$__mpe_code": {
             "prefix": "",
             "coordinateMode": "absolute-v1",
-            "lastSyncTime": 1794421033174,
+            "lastSyncTime": 1796312807886,
             "isModifiedExternally": false,
             "isDeleted": false,
             "filePath": "F:\\MABd2v26.09.5\\resource\\pipeline\\Bag.json",
             "savedViewport": {
-                "x": 274,
-                "y": 178,
-                "zoom": 0.26
+                "x": -121,
+                "y": -58,
+                "zoom": 0.62
             },
             "filename": "Bag",
             "version": "v2.1.0"
@@ -259,31 +259,6 @@
             }
         }
     },
-    "BagUR": {
-        "max_hit": 1,
-        "recognition": {
-            "type": "TemplateMatch",
-            "param": {
-                "roi": [
-                    1111,
-                    300,
-                    90,
-                    55
-                ],
-                "template": "Bag/UR.png",
-                "threshold": 0.9
-            }
-        },
-        "action": {
-            "type": "Click"
-        },
-        "$__mpe_code": {
-            "position": {
-                "x": 2930,
-                "y": 126
-            }
-        }
-    },
     "ClickAnniu": {
         "recognition": {
             "type": "TemplateMatch",
@@ -472,8 +447,8 @@
         ],
         "$__mpe_code": {
             "position": {
-                "x": 3576,
-                "y": 848
+                "x": 3578,
+                "y": 817
             }
         }
     },
@@ -501,8 +476,8 @@
         ],
         "$__mpe_code": {
             "position": {
-                "x": 3578,
-                "y": 1095
+                "x": 3573,
+                "y": 1090
             }
         }
     },
@@ -530,8 +505,8 @@
         ],
         "$__mpe_code": {
             "position": {
-                "x": 3580,
-                "y": 1324
+                "x": 3575,
+                "y": 1350
             }
         }
     },

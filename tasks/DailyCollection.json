@@ -1,0 +1,153 @@
+{
+    "task": [
+        {
+            "name": "DailyCollection",
+            "label": "日常-每日结算（抽卡·餐厅·广场·快速狩猎）",
+            "entry": "StartGame",
+            "description": "游戏内「每日结算」一键完成：免费抽抽乐 → 餐厅经营 → 广场女神像 → 快速狩猎。\n快速狩猎的副本与圣石属性在卡内选：副本四选一（金币/史莱姆/第7章矿石/第9章原木），圣石六选一（火/水/风/光/暗/自动刷数量最少的）。\n分解精炼装备、镜中之战、赛季活动关卡、公会低保不在本卡内，各有独立任务卡。",
+            "controller": [
+                "Win32",
+                "Win32-Window",
+                "Win32-Front"
+            ],
+            "option": [
+                "ChooseHuntStage",
+                "ChooseRock"
+            ],
+            "pipeline_override": {
+                "EnterGame_2": {
+                    "next": [
+                        "每日结算任务入口",
+                        "DailyAllEnd"
+                    ]
+                },
+                "每日结算任务入口": {
+                    "max_hit": 1
+                },
+                "每日结算页检查点": {
+                    "next": ["刷哥布林入口"]
+                },
+                "滑动一次到顶部_圣石": {
+                    "next": ["火之洞穴入口"]
+                },
+                "确认奖励_一键每日": {
+                    "focus": {
+                        "Node.Action.Starting": {
+                            "content": "【完成】每日结算",
+                            "display": ["log"]
+                        }
+                    }
+                }
+            }
+        }
+    ],
+    "option": {
+        "ChooseHuntStage": {
+            "type": "select",
+            "label": "快速狩猎—刷哪个副本（四选一）",
+            "description": "只影响「米饭/火把」那一段刷哪个副本；圣石由下面第二项单独选。",
+            "default_case": "HuntGold",
+            "cases": [
+                {
+                    "name": "HuntGold",
+                    "label": "刷金币（哥布林遗迹）",
+                    "pipeline_override": {
+                        "每日结算页检查点": {
+                            "next": ["刷哥布林入口"]
+                        }
+                    }
+                },
+                {
+                    "name": "HuntSlime",
+                    "label": "刷史莱姆（史莱姆王国）",
+                    "pipeline_override": {
+                        "每日结算页检查点": {
+                            "next": ["刷史莱姆入口"]
+                        }
+                    }
+                },
+                {
+                    "name": "HuntOre7",
+                    "label": "刷第7章矿石（蜥蜴人祭坛）",
+                    "pipeline_override": {
+                        "每日结算页检查点": {
+                            "next": ["刷第7章入口"]
+                        }
+                    }
+                },
+                {
+                    "name": "HuntWood9",
+                    "label": "刷第9章原木（守山人休息处）",
+                    "pipeline_override": {
+                        "每日结算页检查点": {
+                            "next": ["刷第9章入口"]
+                        }
+                    }
+                }
+            ]
+        },
+        "ChooseRock": {
+            "type": "select",
+            "label": "快速狩猎—刷哪种圣石（六选一）",
+            "description": "「自动：刷数量最少的圣石」会读取页面右上角五种圣石的数量，自动挑最少的那种去刷。",
+            "default_case": "AutoLeastRock",
+            "cases": [
+                {
+                    "name": "FireRock",
+                    "label": "火之石（火之洞穴）",
+                    "pipeline_override": {
+                        "滑动一次到顶部_圣石": {
+                            "next": ["火之洞穴入口"]
+                        }
+                    }
+                },
+                {
+                    "name": "WaterRock",
+                    "label": "水之石（水之洞穴）",
+                    "pipeline_override": {
+                        "滑动一次到顶部_圣石": {
+                            "next": ["水之洞穴入口"]
+                        }
+                    }
+                },
+                {
+                    "name": "WindRock",
+                    "label": "风之石（风之洞穴）",
+                    "pipeline_override": {
+                        "滑动一次到顶部_圣石": {
+                            "next": ["风之洞穴入口"]
+                        }
+                    }
+                },
+                {
+                    "name": "LightRock",
+                    "label": "光之石（光明洞穴）",
+                    "pipeline_override": {
+                        "滑动一次到顶部_圣石": {
+                            "next": ["光明洞穴入口"]
+                        }
+                    }
+                },
+                {
+                    "name": "DarkRock",
+                    "label": "暗之石（黑暗洞穴）",
+                    "pipeline_override": {
+                        "滑动一次到顶部_圣石": {
+                            "next": ["黑暗洞穴入口_滑动"]
+                        }
+                    }
+                },
+                {
+                    "name": "AutoLeastRock",
+                    "label": "自动：刷数量最少的圣石",
+                    "pipeline_override": {
+                        "滑动一次到顶部_圣石": {
+                            "next": ["自动刷取最少圣石入口"],
+                            "timeout": 8000
+                        }
+                    }
+                }
+            ]
+        }
+    }
+}

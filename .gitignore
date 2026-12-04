@@ -86,10 +86,10 @@ resource.zip
 # GUI 主程序本体（自带固化图标，v26.10.1 起入库）
 !MaaBd2.exe
 
-# 四个 agent 子进程（源码分别在 data/maintainer/agent/{go-service,rock-picker,fishing,trader}/）
+# 三个 agent 子进程（源码分别在 data/maintainer/agent/{go-service,rock-picker,trader}/）；
+# 钓鱼 agent 已于 2026-12-04 退役，存档见 data/maintainer/retired/fishing-20261204/
 !agent/go-service.exe
 !agent/rock-picker.exe
-!agent/fishing.exe
 !agent/trader.exe
 
 # MaaFramework 运行时：17 个 DLL（v5.15.0，整套入库以保证 clone 可运行）

@@ -1,0 +1,43 @@
+{
+    "task": [
+        {
+            "name": "DailyDrawBag",
+            "label": "日常-分解精炼装备",
+            "entry": "StartGame",
+            "description": "分解装备（一键强化 N/R/SR 未锁定的装备并自动分解）然后精炼装备（精炼一次 18/19/20分的装备）。\n精炼时需要装备仓库的第一页可见符合条件的装备。\n请将此任务执行顺序排在每日结算后",
+            "controller": [
+                "Win32",
+                "Win32-Window",
+                "Win32-Front"
+            ],
+            "pipeline_override": {
+                "EnterGame_2": {
+                    "next": [
+                        "StartBag",
+                        "DailyAllEnd"
+                    ]
+                },
+                "StartBag": {
+                    "max_hit": 1
+                },
+                "AnalysisLast": {
+                    "focus": {
+                        "Node.Action.Starting": {
+                            "content": "【完成】分解装备",
+                            "display": ["log"]
+                        }
+                    }
+                },
+                "IntensifyMain": {
+                    "focus": {
+                        "Node.Action.Starting": {
+                            "content": "【完成】精炼装备",
+                            "display": ["log"]
+                        }
+                    }
+                }
+            }
+        }
+    ],
+    "option": {}
+}

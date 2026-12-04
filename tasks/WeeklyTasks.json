@@ -2,9 +2,9 @@
     "task": [
         {
             "name": "WeeklyTasks",
-            "label": "其余每周任务",
+            "label": "每周任务-装备制作和末日之书（各一次）",
             "entry": "WeeklyTask_Start",
-            "description": "装备制作、末日之书、小屋点赞等",
+            "description": "装备制作和末日之书",
             "controller": [
                 "Win32",
                 "Win32-Window",

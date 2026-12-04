@@ -38,6 +38,12 @@ python data/maintainer/tools/build_release_zip.py
 python data/maintainer/tools/build_release_zip.py --dry-run        # 只看要做什么
 python data/maintainer/tools/build_release_zip.py --no-bump --out cache/_pkgtest/x.zip v26.09.14
 ```
+
+> 📦 **每个版本必须在本机留一份用户包**（`data/updates/`，该目录被 `.gitignore` 忽略，不入库）。
+> 默认 `--out` 就落在 `data/updates/MABd2<版本>-win-x64.zip`；如果用 `--out` 指到临时目录
+> （`cache/_pkgtest/` 那种验证包），打包器会**自动再备份一份**到 `data/updates/` 并打印
+> `[归档] … 校验一致`。确实不想要备份时才加 `--no-archive`。
+> 用途：回滚 / 与 Release 的 asset 对账 / 老用户要「和某版一模一样」的包时直接给。**不要手删。**
 > 🖱️ **双击打包入口 = `tools/build_release_zip.bat`**（v26.09.14 重建，与 .py 同目录）。
 > 它自己找解释器（`.venvs\py313` → WorkBuddy 托管解释器 → `%LOCALAPPDATA%` → `where python`
 > → `py -3`），跑完 `pause` 等按键才关窗，失败也会停住。

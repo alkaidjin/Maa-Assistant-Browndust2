@@ -2,7 +2,7 @@
     "interface_version": 2,
     "name": "MaaBrownDust2",
     "description": "MaaBrownDust2",
-    "version": "v26.11.3",
+    "version": "v26.12.1",
     "license": "misc/LICENSE_SHORT.md",
     "welcome": "README.md",
     "icon": "misc/MaaEnd-Tiny.png",
@@ -86,13 +86,6 @@
             "auto_reconnect": true
         },
         {
-            "child_exec": "agent/fishing",
-            "child_args": [],
-            "timeout": 15000,
-            "identifier": "mxu_browndust_fishing",
-            "auto_reconnect": true
-        },
-        {
             "child_exec": "agent/trader",
             "child_args": [],
             "timeout": 15000,
@@ -103,9 +96,9 @@
     "task": [],
     "import": [
         "tasks/pretasks/LaunchGame.json",
-        "tasks/DailyDrawBag.json",
+        "tasks/DailyCollection.json",
+        "tasks/DailyBag.json",
         "tasks/DailyHarvest.json",
-        "tasks/QuickHunt.json",
         "tasks/MirrorPVP.json",
         "tasks/SeasonBattle.json",
         "tasks/RewardRoutine.json",
@@ -113,7 +106,6 @@
         "tasks/EvilCastle.json",
         "tasks/WarcraftShop.json",
         "tasks/AbsorpAssembleCombined.json",
-        "tasks/MapTrade.json",
-        "tasks/AutoFishing.json"
+        "tasks/MapTrade.json"
     ]
 }

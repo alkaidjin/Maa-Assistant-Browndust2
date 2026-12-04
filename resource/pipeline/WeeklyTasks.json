@@ -3,14 +3,14 @@
         "$__mpe_code": {
             "prefix": "",
             "coordinateMode": "absolute-v1",
-            "lastSyncTime": 1792499983748,
+            "lastSyncTime": 1796318470861,
             "isModifiedExternally": false,
             "isDeleted": false,
             "filePath": "F:\\MABd2v26.09.5\\resource\\pipeline\\WeeklyTasks.json",
             "savedViewport": {
-                "x": -4752,
-                "y": 850,
-                "zoom": 1.05
+                "x": -571,
+                "y": 566,
+                "zoom": 0.24
             },
             "filename": "WeeklyTasks",
             "version": "v2.1.0"
@@ -19,51 +19,16 @@
     "$__mpe_external_StartGame_WeeklyTasks": {
         "$__mpe_code": {
             "position": {
-                "x": 6643,
-                "y": -834
+                "x": 2746,
+                "y": -1038
             }
         }
     },
     "$__mpe_external_魔兽赛季奖励确认_3_WeeklyTasks": {
         "$__mpe_code": {
             "position": {
-                "x": 3188,
-                "y": -789
-            }
-        }
-    },
-    "CHooseCrad_WM": {
-        "max_hit": 2,
-        "recognition": {
-            "type": "TemplateMatch",
-            "param": {
-                "roi": [
-                    217,
-                    72,
-                    71,
-                    61
-                ],
-                "template": [
-                    "Absorb/P.png"
-                ],
-                "green_mask": true,
-                "threshold": [
-                    0.6
-                ]
-            }
-        },
-        "action": {
-            "type": "Click"
-        },
-        "post_delay": 1500,
-        "next": [
-            "FightGameCard_WM",
-            "CHooseCrad_WM"
-        ],
-        "$__mpe_code": {
-            "position": {
-                "x": 2131,
-                "y": -509
+                "x": 2751,
+                "y": -903
             }
         }
     },
@@ -91,115 +56,8 @@
         ],
         "$__mpe_code": {
             "position": {
-                "x": 4280,
-                "y": -457
-            }
-        }
-    },
-    "EnterOperating_WM": {
-        "max_hit": 3,
-        "recognition": {
-            "type": "OCR",
-            "param": {
-                "roi": [
-                    75,
-                    185,
-                    70,
-                    40
-                ],
-                "expected": [
-                    "经营",
-                    "管理"
-                ],
-                "threshold": 0.5
-            }
-        },
-        "pre_delay": 3000,
-        "action": {
-            "type": "Click",
-            "param": {
-                "target": [
-                    110,
-                    170,
-                    1,
-                    1
-                ]
-            }
-        },
-        "repeat": 2,
-        "post_delay": 4500,
-        "next": [
-            "EnterRestaurant_WM"
-        ],
-        "$__mpe_code": {
-            "position": {
-                "x": 1665,
-                "y": -623
-            }
-        }
-    },
-    "EnterRestaurant_WM": {
-        "recognition": {
-            "type": "OCR",
-            "param": {
-                "roi": [
-                    738,
-                    159,
-                    84,
-                    55
-                ],
-                "expected": [
-                    "立刻前往",
-                    "立刻",
-                    "前往"
-                ],
-                "threshold": 0.4
-            }
-        },
-        "action": {
-            "type": "Click"
-        },
-        "post_delay": 7500,
-        "next": [
-            "CHooseCrad_WM",
-            "[JumpBack]魔兽赛季奖励确认_3"
-        ],
-        "$__mpe_code": {
-            "position": {
-                "x": 1872,
-                "y": -507
-            }
-        }
-    },
-    "FightGameCard_WM": {
-        "recognition": {
-            "type": "OCR",
-            "param": {
-                "roi": [
-                    566,
-                    567,
-                    98,
-                    33
-                ],
-                "expected": [
-                    "卡带",
-                    "游戏",
-                    "玩法",
-                    "战斗"
-                ]
-            }
-        },
-        "action": {
-            "type": "Click"
-        },
-        "repeat": 2,
-        "next": [
-            "LASTNIRHT"
-        ],
-        "$__mpe_code": {
-            "position": {
-                "x": 2399,
-                "y": -516
+                "x": 4012,
+                "y": -644
             }
         }
     },
@@ -230,46 +88,8 @@
         ],
         "$__mpe_code": {
             "position": {
-                "x": 3465,
-                "y": -504
-            }
-        }
-    },
-    "LASTNIRHT": {
-        "recognition": {
-            "type": "TemplateMatch",
-            "param": {
-                "roi": [
-                    30,
-                    587,
-                    762,
-                    116
-                ],
-                "template": [
-                    "Mission/MORI.png"
-                ]
-            }
-        },
-        "action": {
-            "type": "Click",
-            "param": {
-                "target_offset": [
-                    33,
-                    22,
-                    -55,
-                    -48
-                ]
-            }
-        },
-        "repeat": 2,
-        "repeat_delay": 500,
-        "next": [
-            "Loading_LN"
-        ],
-        "$__mpe_code": {
-            "position": {
-                "x": 2669,
-                "y": -518
+                "x": 3257,
+                "y": -653
             }
         }
     },
@@ -301,8 +121,8 @@
         ],
         "$__mpe_code": {
             "position": {
-                "x": 3969,
-                "y": -520
+                "x": 3752,
+                "y": -648
             }
         }
     },
@@ -330,8 +150,8 @@
         ],
         "$__mpe_code": {
             "position": {
-                "x": 2920,
-                "y": -526
+                "x": 2465,
+                "y": -661
             }
         }
     },
@@ -378,8 +198,8 @@
         ],
         "$__mpe_code": {
             "position": {
-                "x": 3472,
-                "y": -958
+                "x": 2983,
+                "y": -656
             }
         }
     },
@@ -409,8 +229,8 @@
         ],
         "$__mpe_code": {
             "position": {
-                "x": 3715,
-                "y": -521
+                "x": 3511,
+                "y": -661
             }
         }
     },
@@ -436,16 +256,16 @@
         ],
         "$__mpe_code": {
             "position": {
-                "x": 4542,
-                "y": -461
+                "x": 4270,
+                "y": -635
             }
         }
     },
     "WeeklyTask_End": {
         "$__mpe_code": {
             "position": {
-                "x": -140,
-                "y": 8
+                "x": 1147,
+                "y": -302
             }
         }
     },
@@ -468,26 +288,26 @@
             "wednesday": false
         },
         "next": [
-            "进入我的小屋",
+            "从周任务进入末日之书",
             "[JumpBack]StartGame"
         ],
         "$__mpe_code": {
             "position": {
-                "x": -149,
-                "y": -367
+                "x": 1148,
+                "y": -670
             }
         }
     },
     "WeeklyTask_Start": {
-        "focus": "每周任务（小屋点赞+街机游戏+末日之书+装备制作）入口：请在游戏主界面开始。受 WeeklyTaskSchedule 星期门控控制，仅选定星期执行，其余日子落到 WeeklyTask_End 空节点绿色结束。",
+        "focus": "每周任务（末日之书+装备制作）入口：请在游戏主界面开始。受 WeeklyTaskSchedule 星期门控控制，仅选定星期执行，其余日子落到 WeeklyTask_End 空节点绿色结束。",
         "next": [
             "WeeklyTask_ScheduleEnabled",
             "WeeklyTask_End"
         ],
         "$__mpe_code": {
             "position": {
-                "x": -399,
-                "y": -235
+                "x": 899,
+                "y": -603
             }
         }
     },
@@ -515,40 +335,8 @@
         ],
         "$__mpe_code": {
             "position": {
-                "x": 6113,
-                "y": -462
-            }
-        }
-    },
-    "切换小屋": {
-        "max_hit": 3,
-        "recognition": {
-            "type": "OCR",
-            "param": {
-                "roi": [
-                    1057,
-                    628,
-                    107,
-                    75
-                ],
-                "expected": [
-                    "再次",
-                    "探查"
-                ]
-            }
-        },
-        "action": {
-            "type": "Click"
-        },
-        "repeat": 2,
-        "post_delay": 3000,
-        "next": [
-            "小屋点赞"
-        ],
-        "$__mpe_code": {
-            "position": {
-                "x": 1033,
-                "y": -209
+                "x": 5798,
+                "y": -619
             }
         }
     },
@@ -575,8 +363,8 @@
         ],
         "$__mpe_code": {
             "position": {
-                "x": 5333,
-                "y": -462
+                "x": 5035,
+                "y": -628
             }
         }
     },
@@ -605,42 +393,8 @@
         ],
         "$__mpe_code": {
             "position": {
-                "x": 6373,
-                "y": -462
-            }
-        }
-    },
-    "小屋点赞": {
-        "recognition": {
-            "type": "TemplateMatch",
-            "param": {
-                "template": [
-                    "Mission/xiaowudianzan.png"
-                ]
-            }
-        },
-        "action": {
-            "type": "Click",
-            "param": {
-                "target": [
-                    1167,
-                    79,
-                    1,
-                    1
-                ]
-            }
-        },
-        "repeat": 2,
-        "post_delay": 3000,
-        "next": [
-            "切换小屋",
-            "进入街机游戏",
-            "[JumpBack]StartGame"
-        ],
-        "$__mpe_code": {
-            "position": {
-                "x": 999,
-                "y": -652
+                "x": 6054,
+                "y": -619
             }
         }
     },
@@ -669,8 +423,8 @@
         ],
         "$__mpe_code": {
             "position": {
-                "x": 5593,
-                "y": -462
+                "x": 5291,
+                "y": -624
             }
         }
     },
@@ -704,8 +458,8 @@
         ],
         "$__mpe_code": {
             "position": {
-                "x": 5074,
-                "y": -457
+                "x": 4785,
+                "y": -636
             }
         }
     },
@@ -729,117 +483,8 @@
         ],
         "$__mpe_code": {
             "position": {
-                "x": 3182,
-                "y": -676
-            }
-        }
-    },
-    "点击拜访": {
-        "recognition": {
-            "type": "OCR",
-            "param": {
-                "roi": [
-                    181,
-                    14,
-                    103,
-                    38
-                ],
-                "expected": [
-                    "我",
-                    "的",
-                    "小",
-                    "屋"
-                ]
-            }
-        },
-        "action": {
-            "type": "Click",
-            "param": {
-                "target": [
-                    116,
-                    164,
-                    1,
-                    1
-                ]
-            }
-        },
-        "post_delay": 3000,
-        "next": [
-            "点击随机拜访"
-        ],
-        "$__mpe_code": {
-            "position": {
-                "x": 441,
-                "y": -294
-            }
-        }
-    },
-    "点击随机拜访": {
-        "recognition": {
-            "type": "OCR",
-            "param": {
-                "roi": [
-                    150,
-                    126,
-                    58,
-                    40
-                ],
-                "expected": [
-                    "随",
-                    "机"
-                ]
-            }
-        },
-        "action": {
-            "type": "Click"
-        },
-        "repeat": 2,
-        "post_delay": 3000,
-        "next": [
-            "小屋点赞"
-        ],
-        "$__mpe_code": {
-            "position": {
-                "x": 723,
-                "y": -580
-            }
-        }
-    },
-    "离开街机游戏": {
-        "recognition": {
-            "type": "OCR",
-            "param": {
-                "roi": [
-                    182,
-                    15,
-                    103,
-                    40
-                ],
-                "expected": [
-                    "街机",
-                    "游戏"
-                ]
-            }
-        },
-        "action": {
-            "type": "Click",
-            "param": {
-                "target": [
-                    112,
-                    33,
-                    1,
-                    1
-                ]
-            }
-        },
-        "post_delay": 3000,
-        "next": [
-            "EnterOperating_WM"
-        ],
-        "$__mpe_code": {
-            "position": {
-                "x": 1403,
-                "y": -448
+                "x": 2718,
+                "y": -650
             }
         }
     },
@@ -878,8 +523,8 @@
         ],
         "$__mpe_code": {
             "position": {
-                "x": 5853,
-                "y": -462
+                "x": 5542,
+                "y": -619
             }
         }
     },
@@ -911,89 +556,143 @@
         ],
         "$__mpe_code": {
             "position": {
-                "x": 4818,
-                "y": -463
+                "x": 4524,
+                "y": -637
             }
         }
     },
-    "进入我的小屋": {
+    "从周任务进入末日之书": {
         "recognition": {
-            "type": "OCR",
+            "type": "TemplateMatch",
             "param": {
                 "roi": [
-                    72,
-                    105,
-                    79,
-                    48
+                    427,
+                    635,
+                    56,
+                    62
                 ],
-                "expected": [
-                    "我",
-                    "的",
-                    "小",
-                    "屋"
+                "template": [
+                    "Mission/MISSIONS.png"
                 ]
             }
         },
         "action": {
-            "type": "Click",
-            "param": {
-                "target": [
-                    110,
-                    103,
-                    1,
-                    1
-                ]
-            }
+            "type": "Click"
         },
-        "repeat": 2,
         "post_delay": 3000,
         "next": [
-            "点击拜访"
+            "每周任务"
         ],
         "$__mpe_code": {
             "position": {
-                "x": 177,
-                "y": -282
+                "x": 1432,
+                "y": -668
             }
         }
     },
-    "进入街机游戏": {
+    "每周任务": {
         "recognition": {
             "type": "OCR",
             "param": {
                 "roi": [
-                    271,
-                    174,
-                    77,
-                    51
+                    161,
+                    136,
+                    60,
+                    23
                 ],
                 "expected": [
-                    "街",
-                    "机",
-                    "游",
-                    "戏"
+                    "每周任务",
+                    "每周",
+                    "任务"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_delay": 3000,
+        "next": [
+            "挑战末日之书战斗",
+            "滑动每周任务列表"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 1694,
+                "y": -661
+            }
+        }
+    },
+    "挑战末日之书战斗": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    462,
+                    100,
+                    113,
+                    549
+                ],
+                "expected": [
+                    "末日之书"
                 ]
             }
         },
         "action": {
             "type": "Click",
             "param": {
-                "target": [
-                    307,
-                    172,
-                    1,
-                    1
+                "target_offset": [
+                    692,
+                    35,
+                    -109,
+                    -17
                 ]
             }
         },
-        "post_delay": 4500,
         "next": [
-            "离开街机游戏"
+            "Loading_LN"
         ],
         "$__mpe_code": {
             "position": {
-                "x": 1250,
-                "y": -788
+                "x": 2208,
+                "y": -662
+            }
+        }
+    },
+    "滑动每周任务列表": {
+        "max_hit": 2,
+        "action": {
+            "type": "Swipe",
+            "param": {
+                "begin": [
+                    530,
+                    592,
+                    1,
+                    1
+                ],
+                "end": [
+                    [
+                        530,
+                        187,
+                        1,
+                        1
+                    ]
+                ],
+                "end_hold": [
+                    1000
+                ]
+            }
+        },
+        "next": [
+            "挑战末日之书战斗",
+            "滑动每周任务列表"
+        ],
+        "on_error": [
+            "StartGame"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 1955,
+                "y": -665
             }
         }
     }

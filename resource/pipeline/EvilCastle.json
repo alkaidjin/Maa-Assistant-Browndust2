@@ -3,14 +3,14 @@
         "$__mpe_code": {
             "prefix": "",
             "coordinateMode": "absolute-v1",
-            "lastSyncTime": 1792500291274,
+            "lastSyncTime": 1796381003740,
             "isModifiedExternally": false,
             "isDeleted": false,
             "filePath": "F:\\MABd2v26.09.5\\resource\\pipeline\\EvilCastle.json",
             "savedViewport": {
-                "x": -49,
-                "y": -5230,
-                "zoom": 1.39
+                "x": 362,
+                "y": -1987,
+                "zoom": 0.61
             },
             "filename": "EvilCastle",
             "version": "v2.1.0"
@@ -21,41 +21,6 @@
             "position": {
                 "x": 4492,
                 "y": 3863
-            }
-        }
-    },
-    "CHooseCrad_EC": {
-        "max_hit": 2,
-        "recognition": {
-            "type": "TemplateMatch",
-            "param": {
-                "roi": [
-                    217,
-                    72,
-                    71,
-                    61
-                ],
-                "template": [
-                    "Absorb/P.png"
-                ],
-                "green_mask": true,
-                "threshold": [
-                    0.6
-                ]
-            }
-        },
-        "action": {
-            "type": "Click"
-        },
-        "post_delay": 1500,
-        "next": [
-            "FightGameCard_EC",
-            "CHooseCrad_EC"
-        ],
-        "$__mpe_code": {
-            "position": {
-                "x": 943,
-                "y": 3983
             }
         }
     },
@@ -224,46 +189,6 @@
             }
         }
     },
-    "EnterOperating_EC": {
-        "max_hit": 3,
-        "recognition": {
-            "type": "OCR",
-            "param": {
-                "roi": [
-                    75,
-                    185,
-                    70,
-                    40
-                ],
-                "expected": [
-                    "经营",
-                    "管理"
-                ],
-                "threshold": 0.5
-            }
-        },
-        "pre_delay": 3000,
-        "action": {
-            "type": "Click",
-            "param": {
-                "target": [
-                    110,
-                    181
-                ]
-            }
-        },
-        "post_delay": 3000,
-        "next": [
-            "EnterRestaurant_EC",
-            "EnterOperating_EC"
-        ],
-        "$__mpe_code": {
-            "position": {
-                "x": 299,
-                "y": 3963
-            }
-        }
-    },
     "EnterPVP_EC": {
         "recognition": {
             "type": "TemplateMatch",
@@ -298,42 +223,8 @@
         ],
         "$__mpe_code": {
             "position": {
-                "x": 1542,
-                "y": 3858
-            }
-        }
-    },
-    "EnterRestaurant_EC": {
-        "max_hit": 2,
-        "recognition": {
-            "type": "OCR",
-            "param": {
-                "roi": [
-                    738,
-                    159,
-                    84,
-                    55
-                ],
-                "expected": [
-                    "立刻前往",
-                    "立刻",
-                    "前往"
-                ],
-                "threshold": 0.4
-            }
-        },
-        "action": {
-            "type": "Click"
-        },
-        "post_delay": 9000,
-        "next": [
-            "CHooseCrad_EC",
-            "EnterRestaurant_EC"
-        ],
-        "$__mpe_code": {
-            "position": {
-                "x": 618,
-                "y": 3986
+                "x": 1362,
+                "y": 3906
             }
         }
     },
@@ -364,41 +255,6 @@
             "position": {
                 "x": 1572,
                 "y": 3070
-            }
-        }
-    },
-    "FightGameCard_EC": {
-        "max_hit": 2,
-        "recognition": {
-            "type": "OCR",
-            "param": {
-                "roi": [
-                    566,
-                    567,
-                    98,
-                    33
-                ],
-                "expected": [
-                    "游戏卡带",
-                    "玩法游戏",
-                    "战斗玩法",
-                    "战斗"
-                ]
-            }
-        },
-        "action": {
-            "type": "Click"
-        },
-        "repeat": 2,
-        "repeat_delay": 1500,
-        "next": [
-            "EnterPVP_EC",
-            "FightGameCard_EC"
-        ],
-        "$__mpe_code": {
-            "position": {
-                "x": 1260,
-                "y": 4002
             }
         }
     },
@@ -512,20 +368,20 @@
         ],
         "$__mpe_code": {
             "position": {
-                "x": 1837,
-                "y": 3994
+                "x": 1634,
+                "y": 3907
             }
         }
     },
     "StartCastle": {
         "next": [
-            "EnterOperating_EC",
+            "进入每日结算_肉鸽",
             "[JumpBack]StartGame"
         ],
         "$__mpe_code": {
             "position": {
-                "x": 12,
-                "y": 3755
+                "x": 145,
+                "y": 3826
             }
         }
     },
@@ -849,6 +705,137 @@
             "position": {
                 "x": 2252,
                 "y": 334
+            }
+        }
+    },
+    "恶魔城救赎之塔": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    261,
+                    238,
+                    70,
+                    24
+                ],
+                "expected": [
+                    "救赎之塔",
+                    "救赎",
+                    "之塔"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    1147,
+                    262,
+                    1,
+                    1
+                ]
+            }
+        },
+        "next": [
+            "恶魔城救赎之塔",
+            "EnterPVP_EC",
+            "MoveCastle"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 1109,
+                "y": 3907
+            }
+        }
+    },
+    "每日结算页检查点_肉鸽": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    188,
+                    21,
+                    89,
+                    26
+                ],
+                "expected": [
+                    "每日结算",
+                    "每日",
+                    "结算"
+                ]
+            }
+        },
+        "next": [
+            "点击挑战玩法页_肉鸽"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 635,
+                "y": 3906
+            }
+        }
+    },
+    "点击挑战玩法页_肉鸽": {
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    116,
+                    165,
+                    1,
+                    1
+                ]
+            }
+        },
+        "repeat": 2,
+        "repeat_delay": 1500,
+        "next": [
+            "恶魔城救赎之塔"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 864,
+                "y": 3907
+            }
+        }
+    },
+    "进入每日结算_肉鸽": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    81,
+                    192,
+                    58,
+                    18
+                ],
+                "expected": [
+                    "每日结算",
+                    "每日",
+                    "结算"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    110,
+                    171,
+                    1,
+                    1
+                ]
+            }
+        },
+        "post_delay": 4500,
+        "next": [
+            "进入每日结算_肉鸽",
+            "每日结算页检查点_肉鸽"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 390,
+                "y": 3904
             }
         }
     }

@@ -3,63 +3,32 @@
         "$__mpe_code": {
             "prefix": "",
             "coordinateMode": "absolute-v1",
-            "lastSyncTime": 1794798019319,
+            "lastSyncTime": 1796319477415,
             "isModifiedExternally": false,
             "isDeleted": false,
             "filePath": "F:\\MABd2v26.09.5\\resource\\pipeline\\PVP.json",
             "savedViewport": {
-                "x": -4595,
-                "y": -303,
-                "zoom": 0.86
+                "x": 104,
+                "y": 505,
+                "zoom": 0.8
             },
             "filename": "PVP",
             "version": "v2.1.0"
         }
     },
-    "GoOut2": {
-        "recognition": {
-            "type": "OCR",
-            "param": {
-                "roi": [
-                    657,
-                    649,
-                    94,
-                    28
-                ],
-                "expected": "离开",
-                "threshold": 0.6
-            }
-        },
-        "action": {
-            "type": "Click"
-        },
-        "post_delay": 4500,
-        "next": [
-            "GoOut2",
-            "CorrectPVP",
-            "Worship",
-            "StartGame"
-        ],
-        "$__mpe_code": {
-            "position": {
-                "x": 4794,
-                "y": 514
-            }
-        }
-    },
     "$__mpe_external_StartGame_PVP": {
         "$__mpe_code": {
             "position": {
-                "x": 5770,
-                "y": 611
+                "x": 4657,
+                "y": 447
             }
         }
     },
     "$__mpe_external_魔兽赛季奖励确认_3_PVP": {
         "$__mpe_code": {
             "position": {
-                "x": 824,
-                "y": -79
+                "x": 1684,
+                "y": -416
             }
         }
     },
@@ -90,8 +59,8 @@
         ],
         "$__mpe_code": {
             "position": {
-                "x": 3284,
-                "y": 598
+                "x": 3290,
+                "y": -266
             }
         }
     },
@@ -101,8 +70,8 @@
         ],
         "$__mpe_code": {
             "position": {
-                "x": 3248,
-                "y": 422
+                "x": 3295,
+                "y": -441
             }
         }
     },
@@ -136,41 +105,6 @@
             }
         }
     },
-    "CHooseCrad": {
-        "max_hit": 2,
-        "recognition": {
-            "type": "TemplateMatch",
-            "param": {
-                "roi": [
-                    217,
-                    72,
-                    71,
-                    61
-                ],
-                "template": [
-                    "Absorb/P.png"
-                ],
-                "green_mask": true,
-                "threshold": [
-                    0.6
-                ]
-            }
-        },
-        "action": {
-            "type": "Click"
-        },
-        "post_delay": 1500,
-        "next": [
-            "FightGameCard",
-            "CHooseCrad"
-        ],
-        "$__mpe_code": {
-            "position": {
-                "x": 285,
-                "y": 362
-            }
-        }
-    },
     "CanclePVP": {
         "recognition": {
             "type": "OCR",
@@ -201,8 +135,8 @@
         ],
         "$__mpe_code": {
             "position": {
-                "x": 3293,
-                "y": 998
+                "x": 4040,
+                "y": 545
             }
         }
     },
@@ -218,27 +152,30 @@
                     22
                 ],
                 "expected": "自动战斗",
-                "threshold": 0.6
+                "threshold": 0.9
             }
         },
         "action": {
             "type": "Click",
             "param": {
                 "target": [
-                    1012,
-                    646
+                    1013,
+                    645,
+                    1,
+                    1
                 ]
             }
         },
-        "post_delay": 1500,
+        "post_delay": 3000,
         "next": [
             "SetFree",
+            "FreeYes",
             "ClickAuto"
         ],
         "$__mpe_code": {
             "position": {
-                "x": 2214,
-                "y": 535
+                "x": 2133,
+                "y": 139
             }
         }
     },
@@ -267,198 +204,8 @@
         ],
         "$__mpe_code": {
             "position": {
-                "x": 1644,
-                "y": -18
-            }
-        }
-    },
-    "CorrectPVP": {
-        "recognition": {
-            "type": "OCR",
-            "param": {
-                "roi": [
-                    620,
-                    660,
-                    40,
-                    20
-                ],
-                "expected": "确认",
-                "threshold": 0.6
-            }
-        },
-        "action": {
-            "type": "Click"
-        },
-        "post_delay": 1500,
-        "next": [
-            "CorrectPVP",
-            "Worship",
-            "StartGame"
-        ],
-        "$__mpe_code": {
-            "position": {
-                "x": 5049,
-                "y": 832
-            }
-        }
-    },
-    "EnterOperating_2": {
-        "max_hit": 3,
-        "recognition": {
-            "type": "OCR",
-            "param": {
-                "roi": [
-                    75,
-                    185,
-                    70,
-                    40
-                ],
-                "expected": [
-                    "经营",
-                    "管理"
-                ],
-                "threshold": 0.5
-            }
-        },
-        "pre_delay": 3000,
-        "action": {
-            "type": "Click",
-            "param": {
-                "target": [
-                    110,
-                    170,
-                    1,
-                    1
-                ]
-            }
-        },
-        "repeat": 2,
-        "post_delay": 4500,
-        "next": [
-            "EnterRestaurant_2",
-            "EnterOperating_2"
-        ],
-        "$__mpe_code": {
-            "position": {
-                "x": -385,
-                "y": 228
-            }
-        }
-    },
-    "EnterPVP": {
-        "recognition": {
-            "type": "TemplateMatch",
-            "param": {
-                "roi": [
-                    48,
-                    602,
-                    224,
-                    91
-                ],
-                "template": [
-                    "PVP/EnterPVP.png"
-                ]
-            }
-        },
-        "action": {
-            "type": "Click",
-            "param": {
-                "target_offset": [
-                    19,
-                    24,
-                    -57,
-                    -32
-                ]
-            }
-        },
-        "repeat": 2,
-        "repeat_delay": 1500,
-        "next": [
-            "PVPWaiting",
-            "EnterPVP"
-        ],
-        "$__mpe_code": {
-            "position": {
-                "x": 887,
-                "y": 224
-            }
-        }
-    },
-    "EnterRestaurant_2": {
-        "max_hit": 2,
-        "recognition": {
-            "type": "OCR",
-            "param": {
-                "roi": [
-                    738,
-                    159,
-                    84,
-                    55
-                ],
-                "expected": [
-                    "立刻前往",
-                    "立刻",
-                    "前往"
-                ],
-                "threshold": 0.4
-            }
-        },
-        "action": {
-            "type": "Click",
-            "param": {
-                "target": [
-                    774,
-                    187,
-                    1,
-                    1
-                ]
-            }
-        },
-        "repeat": 2,
-        "timeout": 10000,
-        "next": [
-            "CHooseCrad",
-            "EnterRestaurant_2",
-            "[JumpBack]魔兽赛季奖励确认_3"
-        ],
-        "$__mpe_code": {
-            "position": {
-                "x": -87,
-                "y": 296
-            }
-        }
-    },
-    "FightGameCard": {
-        "recognition": {
-            "type": "OCR",
-            "param": {
-                "roi": [
-                    566,
-                    567,
-                    98,
-                    33
-                ],
-                "expected": [
-                    "卡带",
-                    "游戏",
-                    "玩法",
-                    "战斗"
-                ]
-            }
-        },
-        "action": {
-            "type": "Click"
-        },
-        "repeat": 2,
-        "post_delay": 500,
-        "next": [
-            "EnterPVP",
-            "FightGameCard"
-        ],
-        "$__mpe_code": {
-            "position": {
-                "x": 603,
-                "y": 252
+                "x": 1814,
+                "y": 720
             }
         }
     },
@@ -473,7 +220,9 @@
                     30
                 ],
                 "template": "PVP/Word.png",
-                "threshold": 0.5
+                "threshold": [
+                    0.6
+                ]
             }
         },
         "timeout": 6000,
@@ -485,8 +234,8 @@
         ],
         "$__mpe_code": {
             "position": {
-                "x": 2787,
-                "y": 916
+                "x": 2905,
+                "y": 519
             }
         }
     },
@@ -496,13 +245,12 @@
             "type": "TemplateMatch",
             "param": {
                 "roi": [
-                    835,
-                    260,
-                    70,
-                    35
+                    847,
+                    169,
+                    42,
+                    25
                 ],
-                "template": "PVP/FreeYes.png",
-                "threshold": 0.9
+                "template": "PVP/FreeYes.png"
             }
         },
         "timeout": 6000,
@@ -515,8 +263,8 @@
         ],
         "$__mpe_code": {
             "position": {
-                "x": 2786,
-                "y": 463
+                "x": 2418,
+                "y": 536
             }
         }
     },
@@ -544,39 +292,8 @@
         ],
         "$__mpe_code": {
             "position": {
-                "x": 2140,
-                "y": -64
-            }
-        }
-    },
-    "GoOut1": {
-        "recognition": {
-            "type": "OCR",
-            "param": {
-                "roi": [
-                    1088,
-                    659,
-                    117,
-                    28
-                ],
-                "expected": "离开",
-                "threshold": 0.6
-            }
-        },
-        "action": {
-            "type": "Click"
-        },
-        "post_delay": 4500,
-        "next": [
-            "GoOut1",
-            "CorrectPVP",
-            "Worship",
-            "StartGame"
-        ],
-        "$__mpe_code": {
-            "position": {
-                "x": 4785,
-                "y": 168
+                "x": 2307,
+                "y": -310
             }
         }
     },
@@ -618,8 +335,8 @@
         ],
         "$__mpe_code": {
             "position": {
-                "x": 1943,
-                "y": 426
+                "x": 1831,
+                "y": -175
             }
         }
     },
@@ -648,13 +365,12 @@
         },
         "post_delay": 4500,
         "next": [
-            "Worship",
             "StartGame"
         ],
         "$__mpe_code": {
             "position": {
-                "x": 4701,
-                "y": 824
+                "x": 4385,
+                "y": 530
             }
         }
     },
@@ -676,12 +392,12 @@
             "type": "Click"
         },
         "next": [
-            "WaitForPVP"
+            "StartGame"
         ],
         "$__mpe_code": {
             "position": {
-                "x": 3889,
-                "y": 437
+                "x": 4389,
+                "y": 80
             }
         }
     },
@@ -698,46 +414,15 @@
             "PVPWaiting",
             "[JumpBack]魔兽赛季奖励确认_3",
             "GetDaily_1",
+            "Worship",
             "MovePVP",
             "SeasonReward",
             "CorrectFirst"
         ],
         "$__mpe_code": {
             "position": {
-                "x": 1138,
-                "y": -300
-            }
-        }
-    },
-    "Quit": {
-        "recognition": {
-            "type": "TemplateMatch",
-            "param": {
-                "roi": [
-                    778,
-                    188,
-                    32,
-                    32
-                ],
-                "template": "PVP/X.png",
-                "threshold": [
-                    0.8
-                ]
-            }
-        },
-        "action": {
-            "type": "Click"
-        },
-        "next": [
-            "WaitForPVP",
-            "Quit",
-            "GoOut1",
-            "GoOut2"
-        ],
-        "$__mpe_code": {
-            "position": {
-                "x": 4491,
-                "y": 407
+                "x": 1144,
+                "y": -412
             }
         }
     },
@@ -772,8 +457,8 @@
         ],
         "$__mpe_code": {
             "position": {
-                "x": 1290,
-                "y": 307
+                "x": 1814,
+                "y": 340
             }
         }
     },
@@ -782,13 +467,12 @@
             "type": "TemplateMatch",
             "param": {
                 "roi": [
-                    835,
-                    260,
-                    70,
-                    35
+                    847,
+                    169,
+                    42,
+                    25
                 ],
-                "template": "PVP/FreeNo.png",
-                "threshold": 0.5
+                "template": "PVP/FreeNo.png"
             }
         },
         "action": {
@@ -802,8 +486,8 @@
         ],
         "$__mpe_code": {
             "position": {
-                "x": 2500,
-                "y": 528
+                "x": 2418,
+                "y": 132
             }
         }
     },
@@ -815,7 +499,7 @@
                     800,
                     414,
                     50,
-                    21
+                    40
                 ],
                 "expected": [
                     "MAX"
@@ -833,52 +517,20 @@
         ],
         "$__mpe_code": {
             "position": {
-                "x": 3820,
-                "y": 94
+                "x": 4129,
+                "y": -42
             }
         }
     },
     "StartPVP": {
         "next": [
-            "FightGameCard",
-            "EnterOperating_2",
+            "进入每日结算_PVP",
             "[JumpBack]StartGame"
         ],
         "$__mpe_code": {
             "position": {
-                "x": -687,
-                "y": -54
-            }
-        }
-    },
-    "WaitForPVP": {
-        "recognition": {
-            "type": "OCR",
-            "param": {
-                "roi": [
-                    47,
-                    611,
-                    168,
-                    75
-                ],
-                "expected": [
-                    "正在",
-                    "进行",
-                    "中的"
-                ]
-            }
-        },
-        "post_delay": 12000,
-        "next": [
-            "WaitForPVP",
-            "Quit",
-            "GoOut1",
-            "GoOut2"
-        ],
-        "$__mpe_code": {
-            "position": {
-                "x": 4200,
-                "y": 410
+                "x": -234,
+                "y": -341
             }
         }
     },
@@ -904,8 +556,8 @@
         ],
         "$__mpe_code": {
             "position": {
-                "x": 5420,
-                "y": 821
+                "x": 617,
+                "y": 461
             }
         }
     },
@@ -931,8 +583,8 @@
         ],
         "$__mpe_code": {
             "position": {
-                "x": 5772,
-                "y": 807
+                "x": 888,
+                "y": 503
             }
         }
     },
@@ -954,12 +606,41 @@
             }
         },
         "next": [
-            "StartGame"
+            "WorshipMove3"
         ],
         "$__mpe_code": {
             "position": {
-                "x": 6105,
-                "y": 829
+                "x": 1151,
+                "y": 514
+            }
+        }
+    },
+    "WorshipMove3": {
+        "action": {
+            "type": "Swipe",
+            "param": {
+                "begin": [
+                    192,
+                    588
+                ],
+                "end": [
+                    [
+                        247,
+                        629,
+                        1,
+                        1
+                    ]
+                ],
+                "end_hold": 200
+            }
+        },
+        "next": [
+            "ClickAuto"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 1407,
+                "y": 513
             }
         }
     },
@@ -991,12 +672,118 @@
         },
         "post_delay": 1500,
         "next": [
+            "开启后台模式",
             "SetMax"
         ],
         "$__mpe_code": {
             "position": {
                 "x": 3553,
                 "y": 108
+            }
+        }
+    },
+    "前往镜中之战": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    198,
+                    79,
+                    69,
+                    22
+                ],
+                "expected": [
+                    "镜中之战"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    1146,
+                    103,
+                    1,
+                    1
+                ]
+            }
+        },
+        "post_delay": 3000,
+        "next": [
+            "前往镜中之战",
+            "PVPWaiting",
+            "MovePVP",
+            "SeasonReward",
+            "CorrectFirst"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 867,
+                "y": -210
+            }
+        }
+    },
+    "开启后台模式": {
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "roi": [
+                    848,
+                    327,
+                    42,
+                    26
+                ],
+                "template": [
+                    "PVP/HOUTAIMOSHI.png"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    868,
+                    340,
+                    1,
+                    1
+                ]
+            }
+        },
+        "next": [
+            "SetMax"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 3824,
+                "y": -19
+            }
+        }
+    },
+    "每日结算页检查点_PVP": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    188,
+                    21,
+                    89,
+                    26
+                ],
+                "expected": [
+                    "每日结算",
+                    "每日",
+                    "结算"
+                ]
+            }
+        },
+        "post_delay": 3000,
+        "next": [
+            "点击挑战玩法页_镜中之战"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 347,
+                "y": -210
             }
         }
     },
@@ -1030,6 +817,70 @@
             }
         }
     },
+    "点击挑战玩法页_镜中之战": {
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    116,
+                    165,
+                    1,
+                    1
+                ]
+            }
+        },
+        "repeat": 2,
+        "repeat_delay": 1500,
+        "next": [
+            "前往镜中之战"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 607,
+                "y": -210
+            }
+        }
+    },
+    "进入每日结算_PVP": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    81,
+                    192,
+                    58,
+                    18
+                ],
+                "expected": [
+                    "每日结算",
+                    "每日",
+                    "结算"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    110,
+                    171,
+                    1,
+                    1
+                ]
+            }
+        },
+        "post_delay": 4500,
+        "next": [
+            "进入每日结算_PVP",
+            "每日结算页检查点_PVP"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 79,
+                "y": -210
+            }
+        }
+    },
     "鸡尾酒倍数": {
         "recognition": {
             "type": "TemplateMatch",
@@ -1046,10 +897,10 @@
             "type": "Click",
             "param": {
                 "target": [
-                    846,
-                    231,
-                    11,
-                    5
+                    844,
+                    227,
+                    10,
+                    3
                 ]
             }
         },

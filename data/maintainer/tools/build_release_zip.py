@@ -62,7 +62,7 @@ BD2MAA 发布包构建工具
                见下方 check_version_json）；updater_cache.json（运行时缓存）；
                各文档正文里的历史叙述（v26.09.7 / v26.09.6 … 是事实，改了就是篡改历史）。
 """
-import os, sys, json, time, re, zipfile, hashlib, argparse, subprocess, html
+import os, sys, json, time, re, zipfile, hashlib, argparse, subprocess, html, shutil
 
 def _find_base():
     """定位项目根：从脚本所在目录逐级向上找「同时含 interface.json 与 MaaBd2.exe」的目录。
@@ -97,15 +97,12 @@ EXCLUDE_DIRS  = {'.git', '.workbuddy', 'cache', 'config', 'debug', 'updates', '_
                  # v26.09.14 起它住在 data/maintainer/agent/ 下，本条是护栏 —— 万一有人把它挪回
                  # agent/，仍然不会被扫进包。
                  'rock-picker',
-                 # 第三个 agent（钓鱼小游戏 FishingMinigame）的 Go 源码，同上：
-                 # 只有 agent/fishing.exe 进包，源码只入仓库。
-                 'fishing',
                  # 第四个 agent（每日跑商 TradeRun）的 Go 源码，同上：
                  # 只有 agent/trader.exe 进包，源码只入仓库。
                  'trader',
                  # go-service 守护进程的裁剪 fork 源码（v26.09.14 起入仓，住在
                  # data/maintainer/agent/go-service/，已被 'maintainer' 整目录排除）。
-                 # 本条同 rock-picker/fishing 是护栏：挪回 agent/ 也不会把源码扫进包，
+                 # 本条同 rock-picker 是护栏：挪回 agent/ 也不会把源码扫进包，
                  # 而 agent/go-service.exe 是文件，不受目录名排除影响。
                  'go-service',
                  # ⚠️ 维护者档案目录（打包器 / 备份器 / 图标工具 / 开发辅助脚本 / 退役件存档）。
@@ -164,9 +161,11 @@ EXCLUDE_FILES = {
     # 只会出现在维护者的工作区里。2026-09-28 发现它差点被 os.walk 扫进 v26.09.13 包体。
     'resource.zip',
     # 仓库元数据：collect() 对 EXCLUDE_FILES 是「相对路径 或 文件名」双匹配，
-    # 所以这两项会连同嵌套的 git 元数据一起排除（如 resource/model/.gitignore，
+    # 所以这几项会连同嵌套的 git 元数据一起排除（如 resource/model/.gitignore，
     # 其内容只是 "ocr"，与根 .gitignore:29 重复）。这是预期行为 —— 用户包里不该有 git 元数据。
-    '.gitattributes', '.gitignore',
+    # .gitkeep：只为了让 git 保留空目录（resource/image/TRADE/.gitkeep），
+    # 2026-12-04 发版审查时发现它被 os.walk 扫进了包体。
+    '.gitattributes', '.gitignore', '.gitkeep',
     # ---- v26.09.11 起：旧版遗留文件（改名 / 下架的老文档、老视频）不再在这里逐条维护 ----
     # 它们全部由 retired_files.json 兜底排除（collect() 按 rel 精确匹配 RETIRED_FILES，见下）：
     # 那份清单与「清理旧版遗留文件」逻辑**同源**，一处维护、两边生效。
@@ -342,11 +341,7 @@ REQUIRED_FILES = [
     # 狩猎场-圣石洞穴「自动刷数量最少的圣石」用的自定义识别器 LeastRockPicker。
     # child_exec = agent/rock-picker（CreateProcess 自动补 .exe）。
     'agent/rock-picker.exe',
-    # 第三个 agent：钓鱼小游戏。提供 custom action FishingMinigame
-    # （resource/pipeline/AutoFishing.json 的 Fishing_Minigame 节点）。
-    # child_exec = agent/fishing（CreateProcess 自动补 .exe）。
-    'agent/fishing.exe',
-    # 第四个 agent：每日跑商（商店套利）。提供 custom action TradeRun
+    # 第三个 agent：每日跑商（商店套利）。提供 custom action TradeRun
     # （resource/pipeline/MapTrade.json 的 Trade_Start 节点）。
     # child_exec = agent/trader（CreateProcess 自动补 .exe）。
     'agent/trader.exe',
@@ -382,9 +377,8 @@ REQUIRED_FILES = [
     'resource/image/Absorb/S3.png', 'resource/image/Absorb/S4.png', 'resource/image/Absorb/S5.png',
     'resource/image/Absorb/S15.png',
     'resource/image/Sociaty/GONGHUI3.png',
-    # v26.09.12 新增：PVP「镜中之战」改从广场直接点入口，靠这张图定位入口按钮。
-    'resource/image/Square/PP.png',
-    'resource/image/Warcraft/LVDown.png', 'resource/image/Warcraft/LVUP.png',
+    # 2026-12-04 清掉 49 张「没有任何节点引用」的模板图后，这三条 REQUIRED 一起移除
+    # （Square/PP.png 是旧版广场点入口定位图、Warcraft/LVUP|LVDown 是已退役的回归赛季快速战斗用）。
     # OCR 推理模型（README 第 4 节声明随 release zip 派发；仓库因体积不追踪）
     'resource/model/ocr/det.onnx', 'resource/model/ocr/rec.onnx', 'resource/model/ocr/keys.txt',
     # 核心运行库（MaaBd2.exe 依赖；整目录 maafw/ 其余文件由 REQUIRED_DIRS 兜底）
@@ -1057,7 +1051,10 @@ def main():
     # 资产名必须含 OS 与架构关键字（win / x64）：MXU「设置-更新」的 GitHub 回退通道
     # 用 matchGitHubAsset() 按这两个关键字匹配资产，缺一个就匹配不到、只剩"发现新版本"
     # 却没有下载按钮。打包器出的名字同时满足打包器自身与 mirrorchyan workflow 的 glob。
-    ap.add_argument('--out', help='输出 zip 路径，默认 updates/MABd2<version>-win-x64.zip')
+    ap.add_argument('--out', help='输出 zip 路径，默认 data/updates/MABd2<version>-win-x64.zip；'
+                                  '指到别处时产物仍会额外备份到 data/updates/（见 --no-archive）')
+    ap.add_argument('--no-archive', action='store_true',
+                    help='不把产物额外备份到 data/updates/（默认会备份：每个版本本地留一份用户包）')
     ap.add_argument('--verify', action='store_true', help='只校验已有 zip')
     ap.add_argument('--no-verify', action='store_true', help='只构建不校验')
     ap.add_argument('--no-bump', action='store_true',
@@ -1157,6 +1154,23 @@ def main():
         ok = verify(out, version)
     else:
         ok = True
+
+    # ---- 7. 本地归档：每个版本都留一份用户包 ----
+    # 默认 --out 本来就落在 data/updates/（归档位本身）；但如果调用方用 --out 指到别处
+    # （例如 cache/_pkgtest 的临时验证包），这里再补一份到归档目录 —— v26.11.2 就是只有
+    # 临时包、被删掉后本地再无副本。--no-archive 可显式关掉。
+    if ok and not args.no_archive:
+        arch_dir = os.path.join(BASE, 'data', 'updates')
+        arch = os.path.join(arch_dir, os.path.basename(out))
+        if os.path.abspath(arch) != os.path.abspath(out):
+            os.makedirs(arch_dir, exist_ok=True)
+            shutil.copyfile(out, arch)
+            h_src = hashlib.sha256(open(out, 'rb').read()).hexdigest()
+            h_dst = hashlib.sha256(open(arch, 'rb').read()).hexdigest()
+            log('[归档] %s（%.1f MiB）sha256=%s%s' % (
+                os.path.relpath(arch, BASE).replace('\\', '/'),
+                os.path.getsize(arch) / 1048576, h_dst[:16],
+                '  校验一致' if h_src == h_dst else '  !! 校验不一致'))
 
     if ok:
         log('')
