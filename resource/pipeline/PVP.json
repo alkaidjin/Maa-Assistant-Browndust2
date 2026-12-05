@@ -3,14 +3,14 @@
         "$__mpe_code": {
             "prefix": "",
             "coordinateMode": "absolute-v1",
-            "lastSyncTime": 1796319477415,
+            "lastSyncTime": 1796481250812,
             "isModifiedExternally": false,
             "isDeleted": false,
             "filePath": "F:\\MABd2v26.09.5\\resource\\pipeline\\PVP.json",
             "savedViewport": {
-                "x": 104,
-                "y": 505,
-                "zoom": 0.8
+                "x": -378,
+                "y": 121,
+                "zoom": 0.47
             },
             "filename": "PVP",
             "version": "v2.1.0"

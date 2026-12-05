@@ -2,6 +2,7 @@ package main
 
 import (
 	"fmt"
+	"time"
 
 	maa "github.com/MaaXYZ/maa-framework-go/v4"
 )
@@ -65,6 +66,20 @@ func (a *TradeRun) Run(ctx *maa.Context, arg *maa.CustomActionArg) bool {
 	if len(sell) == 0 && !p.EnableBuy {
 		focus(ctx, "跑商：今日无峰值商品且未启用采购，已结束", logDisplay)
 		return true
+	}
+
+	// 1.5 换日窗口硬规则：北京时间 23:00–24:00 不卖货。
+	// 商店刷新时刻跟客户端启动时间有关，这一小时里「今天该卖什么」不可靠，
+	// 跑去店里只会对空货架滑格、最后卖出 0 件，所以直接跳过出售（采购/料理照常）。
+	if p.EnableSell && !p.DryRun {
+		if inWindow, ts := sellBlackoutWindow(time.Now()); inWindow {
+			msg := fmt.Sprintf(
+				"跑商：%s 处于 23:00–24:00 换日窗口 → 今日不执行出售（商店刷新跟客户端启动时间有关，高价日可能取错）。"+
+					"规则：这个时间段只采购/料理，不卖货。", ts)
+			logf("sell skipped: blackout window 23:00-24:00 (now=%s)", ts)
+			focus(ctx, msg, logDisplay)
+			return true
+		}
 	}
 
 	// 2. Navigate to the Q_sp6 merchant (pipeline-driven).

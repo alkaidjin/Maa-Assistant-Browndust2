@@ -1,6 +1,7 @@
 # Debug 文件和截图
 debug/
 debug/*.png
+debug_exports/
 debug/on_error/*.png
 *.jpg
 *.jpeg

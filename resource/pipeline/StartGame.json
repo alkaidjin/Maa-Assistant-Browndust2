@@ -3,14 +3,14 @@
         "$__mpe_code": {
             "prefix": "",
             "coordinateMode": "absolute-v1",
-            "lastSyncTime": 1794797892686,
+            "lastSyncTime": 1796481242303,
             "isModifiedExternally": false,
             "isDeleted": false,
             "filePath": "F:\\MABd2v26.09.5\\resource\\pipeline\\StartGame.json",
             "savedViewport": {
-                "x": 86,
-                "y": -1097,
-                "zoom": 0.58
+                "x": -140,
+                "y": -921,
+                "zoom": 0.49
             },
             "filename": "StartGame",
             "version": "v2.1.0"
@@ -601,6 +601,7 @@
             "[JumpBack]GoBack",
             "[JumpBack]GoBack2",
             "[JumpBack]PVPAward",
+            "[JumpBack]PVP晋升确认",
             "[JumpBack]SeasonReward",
             "[JumpBack]CorrectWarcraft"
         ],
@@ -812,6 +813,31 @@
             "position": {
                 "x": 1320,
                 "y": 3032
+            }
+        }
+    },
+    "PVP晋升确认": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    620,
+                    660,
+                    40,
+                    20
+                ],
+                "expected": "确认",
+                "threshold": 0.8
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_delay": 2000,
+        "$__mpe_code": {
+            "position": {
+                "x": 1603,
+                "y": 3049
             }
         }
     }

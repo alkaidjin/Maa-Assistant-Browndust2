@@ -123,7 +123,13 @@ EXCLUDE_DIRS  = {'.git', '.workbuddy', 'cache', 'config', 'debug', 'updates', '_
                  'logs',
                  # assets/ 与 docs/ 同理：分别是给 AI Agent 用的技能包（assets/agent/skills/…）
                  # 与设计文档（docs/agent-cli-design.md），维护者侧物料，用户包用不到。
-                 'assets', 'docs'}
+                 'assets', 'docs',
+                 # ---- v26.12.2：MXU「导出日志」产物护栏（2026-12-06 实测补上）----
+                 # MXU 的「导出日志」会把 debug/ 下的运行日志打包到项目根的
+                 # debug_exports/<时间戳>/ 里。它同样被 .gitignore 忽略，但 collect() 是
+                 # os.walk 读磁盘 → 实测混进包 54 个条目 / 约 14 MiB（含账号 UID、本机路径、
+                 # 全部排障日志），既泄隐私又把包撑大，必须整目录排除。
+                 'debug_exports'}
 # 注意：EXCLUDE_DIRS 是**按目录名**（不是按相对路径）匹配的 —— 任何层级下叫这些名字的
 # 目录都会被整体跳过。当前无副作用；但若将来在 resource/ 等目录下新建名为 config / cache /
 # debug 的**合法**子目录，会被静默吞掉、不进包。新增此类目录名时请先确认这里。

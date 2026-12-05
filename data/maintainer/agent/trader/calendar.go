@@ -74,13 +74,41 @@ const (
 // field already stores the Chinese shop name, no mapping is needed.
 func shopLabel(code string) string { return code }
 
+// beijingZone is the local timezone used for every game-day computation.
+var beijingZone = time.FixedZone("UTC+8", 8*3600)
+
+// sellBlackoutWindow reports whether the peak-price day is unreliable right now.
+//
+// 2026-12-06 实测结论：商店/日常的刷新时刻并不固定在北京时间某一个整点，
+// 很可能跟玩家客户端本次启动的时间有关（同一分钟不同启动会看到不同的日号）。
+// 因此 23:00–24:00 这一段直接不卖货 —— 宁可少卖一天，也不要跑到错的商店、
+// 对着空货架滑 7 次然后卖 0 件。
+//
+// 返回 (是否处于窗口内, 当前北京时间字符串)。
+func sellBlackoutWindow(now time.Time) (bool, string) {
+	t := now.In(beijingZone)
+	if t.Hour() == 23 {
+		return true, t.Format("01-02 15:04")
+	}
+	return false, ""
+}
+
+// gameDayBoundaryMinute is the local time-of-day at which the in-game trade day
+// rolls over: 23:30 (1410 = 23*60+30).
+//
+// 2026-12-05 实测纠错：旧实现按「KST 00:00 = 北京 23:00」在 23:00 就切到次日，
+// 结果 23:20 跑商取到 D6（闪闪铁板虾@沙漠之花）而游戏内仍是 D5（鱼子酱蛋包饭@
+// 合约之战），去错商店、货架没有该商品，卖出 0 件。
+// 2026-12-06 用户实测确认：日常/商店的重置点是本地 23:30，故以此为准。
+const gameDayBoundaryMinute = 23*60 + 30
+
 // gameDay returns the in-game calendar day for the given local time.
 //
-// Shops reset at KST 00:00 = Beijing (UTC+8) 23:00 of the previous day.
-// So at Beijing time 23:00 the "next" game day has already started.
+// 规则：本地时间 23:30 之后算「次日」，23:30 之前算「当天」。
+// 例：12-05 23:20 → 5；12-05 23:30 → 6；12-06 00:10 → 6；12-06 23:29 → 6。
 func gameDay(now time.Time) int {
-	t := now.In(time.FixedZone("UTC+8", 8*3600))
-	if t.Hour() >= 23 {
+	t := now.In(beijingZone)
+	if t.Hour()*60+t.Minute() >= gameDayBoundaryMinute {
 		t = t.AddDate(0, 0, 1)
 	}
 	return t.Day()
@@ -118,7 +146,11 @@ func loadCalendar(p tradeParam) (*PriceCalendar, int, error) {
 		return nil, 0, err
 	}
 
-	return &cal, gameDay(time.Now()), nil
+	day := gameDay(time.Now())
+	logf("calendar: %d day-key(s), boundary=%02d:%02d local, now=%s -> game day %d",
+		len(cal.Days), gameDayBoundaryMinute/60, gameDayBoundaryMinute%60,
+		time.Now().In(beijingZone).Format("2006-01-02 15:04"), day)
+	return &cal, day, nil
 }
 
 // validate enforces schema_version, timezone, and that every day key is 1..31

@@ -330,8 +330,8 @@
             "type": "Click",
             "param": {
                 "target": [
-                    113,
-                    33,
+                    118,
+                    34,
                     1,
                     1
                 ]
@@ -347,38 +347,6 @@
             "position": {
                 "x": 2140,
                 "y": 2543
-            }
-        }
-    },
-    "Cook_Compete": {
-        "recognition": {
-            "type": "TemplateMatch",
-            "param": {
-                "template": [
-                    "COOK/cooking_back.png"
-                ]
-            }
-        },
-        "action": {
-            "type": "Click",
-            "param": {
-                "target": [
-                    113,
-                    32,
-                    1,
-                    1
-                ]
-            }
-        },
-        "post_delay": 3000,
-        "focus": "当前料理制作完成",
-        "next": [
-            "Cook_Result_Close"
-        ],
-        "$__mpe_code": {
-            "position": {
-                "x": 2437,
-                "y": 2987
             }
         }
     },
@@ -406,7 +374,7 @@
         "post_delay": 6000,
         "focus": "",
         "next": [
-            "Cook_Compete"
+            "Cook_Settle"
         ],
         "$__mpe_code": {
             "position": {
@@ -466,21 +434,29 @@
         "post_delay": 2000,
         "focus": "",
         "next": [
-            "Cook_dish_01",
-            "Cook_dish_02",
-            "Cook_dish_03",
-            "Cook_dish_04",
-            "Cook_dish_05",
-            "Cook_dish_06",
-            "Cook_dish_07",
-            "Cook_dish_08",
-            "Cook_dish_09",
-            "Cook_dish_10",
-            "Cook_dish_11",
-            "Cook_dish_12",
-            "Cook_dish_13",
-            "Cook_dish_14",
-            "Cook_dish_15"
+            "dish_01",
+            "dish_02",
+            "dish_03",
+            "dish_04",
+            "dish_05",
+            "dish_06",
+            "dish_07",
+            "dish_08",
+            "dish_09",
+            "dish_10",
+            "dish_11",
+            "dish_12",
+            "dish_13",
+            "dish_14",
+            "dish_15",
+            "dish_16",
+            "dish_17",
+            "dish_18",
+            "dish_19",
+            "dish_20",
+            "dish_21",
+            "dish_22",
+            "Cook_Back"
         ],
         "$__mpe_code": {
             "position": {
@@ -489,48 +465,633 @@
             }
         }
     },
-    "Cook_Result_Close": {
+    "dish_01": {
+        "max_hit": 1,
         "recognition": {
             "type": "TemplateMatch",
             "param": {
                 "roi": [
-                    148,
-                    8,
-                    96,
-                    56
+                    492,
+                    85,
+                    672,
+                    586
                 ],
                 "template": [
-                    "COOK/cooking_entry.png"
+                    "COOK/dish/dish_01.png"
                 ],
-                "threshold": 0.7
+                "threshold": 0.8,
+                "order_by": "Score"
             }
         },
-        "post_delay": 1500,
-        "focus": "",
+        "action": {
+            "type": "Click"
+        },
+        "post_delay": 2000,
         "next": [
-            "Cook_dish_01",
-            "Cook_dish_02",
-            "Cook_dish_03",
-            "Cook_dish_04",
-            "Cook_dish_05",
-            "Cook_dish_06",
-            "Cook_dish_07",
-            "Cook_dish_08",
-            "Cook_dish_09",
-            "Cook_dish_10",
-            "Cook_dish_11",
-            "Cook_dish_12",
-            "Cook_dish_13",
-            "Cook_dish_14",
-            "Cook_dish_15",
-            "Cook_Back"
-        ],
-        "$__mpe_code": {
-            "position": {
-                "x": 503,
-                "y": 3446
+            "Cook_Make_MAX"
+        ]
+    },
+    "dish_02": {
+        "max_hit": 1,
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "roi": [
+                    492,
+                    85,
+                    672,
+                    586
+                ],
+                "template": [
+                    "COOK/dish/dish_02.png"
+                ],
+                "threshold": 0.8,
+                "order_by": "Score"
             }
-        }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_delay": 2000,
+        "next": [
+            "Cook_Make_MAX"
+        ]
+    },
+    "dish_03": {
+        "max_hit": 1,
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "roi": [
+                    492,
+                    85,
+                    672,
+                    586
+                ],
+                "template": [
+                    "COOK/dish/dish_03.png"
+                ],
+                "threshold": 0.8,
+                "order_by": "Score"
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_delay": 2000,
+        "next": [
+            "Cook_Make_MAX"
+        ]
+    },
+    "dish_04": {
+        "max_hit": 1,
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "roi": [
+                    492,
+                    85,
+                    672,
+                    586
+                ],
+                "template": [
+                    "COOK/dish/dish_04.png"
+                ],
+                "threshold": 0.8,
+                "order_by": "Score"
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_delay": 2000,
+        "next": [
+            "Cook_Make_MAX"
+        ]
+    },
+    "dish_05": {
+        "max_hit": 1,
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "roi": [
+                    492,
+                    85,
+                    672,
+                    586
+                ],
+                "template": [
+                    "COOK/dish/dish_05.png"
+                ],
+                "threshold": 0.8,
+                "order_by": "Score"
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_delay": 2000,
+        "next": [
+            "Cook_Make_MAX"
+        ]
+    },
+    "dish_06": {
+        "max_hit": 1,
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "roi": [
+                    492,
+                    85,
+                    672,
+                    586
+                ],
+                "template": [
+                    "COOK/dish/dish_06.png"
+                ],
+                "threshold": 0.8,
+                "order_by": "Score"
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_delay": 2000,
+        "next": [
+            "Cook_Make_MAX"
+        ]
+    },
+    "dish_07": {
+        "max_hit": 1,
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "roi": [
+                    492,
+                    85,
+                    672,
+                    586
+                ],
+                "template": [
+                    "COOK/dish/dish_07.png"
+                ],
+                "threshold": 0.8,
+                "order_by": "Score"
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_delay": 2000,
+        "next": [
+            "Cook_Make_MAX"
+        ]
+    },
+    "dish_08": {
+        "max_hit": 1,
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "roi": [
+                    492,
+                    85,
+                    672,
+                    586
+                ],
+                "template": [
+                    "COOK/dish/dish_08.png"
+                ],
+                "threshold": 0.8,
+                "order_by": "Score"
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_delay": 2000,
+        "next": [
+            "Cook_Make_MAX"
+        ]
+    },
+    "dish_09": {
+        "max_hit": 1,
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "roi": [
+                    492,
+                    85,
+                    672,
+                    586
+                ],
+                "template": [
+                    "COOK/dish/dish_09.png"
+                ],
+                "threshold": 0.8,
+                "order_by": "Score"
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_delay": 2000,
+        "next": [
+            "Cook_Make_MAX"
+        ]
+    },
+    "dish_10": {
+        "max_hit": 1,
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "roi": [
+                    492,
+                    85,
+                    672,
+                    586
+                ],
+                "template": [
+                    "COOK/dish/dish_10.png"
+                ],
+                "threshold": 0.8,
+                "order_by": "Score"
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_delay": 2000,
+        "next": [
+            "Cook_Make_MAX"
+        ]
+    },
+    "dish_11": {
+        "max_hit": 1,
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "roi": [
+                    492,
+                    85,
+                    672,
+                    586
+                ],
+                "template": [
+                    "COOK/dish/dish_11.png"
+                ],
+                "threshold": 0.8,
+                "order_by": "Score"
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_delay": 2000,
+        "next": [
+            "Cook_Make_MAX"
+        ]
+    },
+    "dish_12": {
+        "max_hit": 1,
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "roi": [
+                    492,
+                    85,
+                    672,
+                    586
+                ],
+                "template": [
+                    "COOK/dish/dish_12.png"
+                ],
+                "threshold": 0.8,
+                "order_by": "Score"
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_delay": 2000,
+        "next": [
+            "Cook_Make_MAX"
+        ]
+    },
+    "dish_13": {
+        "max_hit": 1,
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "roi": [
+                    492,
+                    85,
+                    672,
+                    586
+                ],
+                "template": [
+                    "COOK/dish/dish_13.png"
+                ],
+                "threshold": 0.8,
+                "order_by": "Score"
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_delay": 2000,
+        "next": [
+            "Cook_Make_MAX"
+        ]
+    },
+    "dish_14": {
+        "max_hit": 1,
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "roi": [
+                    492,
+                    85,
+                    672,
+                    586
+                ],
+                "template": [
+                    "COOK/dish/dish_14.png"
+                ],
+                "threshold": 0.8,
+                "order_by": "Score"
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_delay": 2000,
+        "next": [
+            "Cook_Make_MAX"
+        ]
+    },
+    "dish_15": {
+        "max_hit": 1,
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "roi": [
+                    492,
+                    85,
+                    672,
+                    586
+                ],
+                "template": [
+                    "COOK/dish/dish_15.png"
+                ],
+                "threshold": 0.8,
+                "order_by": "Score"
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_delay": 2000,
+        "next": [
+            "Cook_Make_MAX"
+        ]
+    },
+    "dish_16": {
+        "max_hit": 1,
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "roi": [
+                    492,
+                    85,
+                    672,
+                    586
+                ],
+                "template": [
+                    "COOK/dish/dish_16.png"
+                ],
+                "threshold": 0.8,
+                "order_by": "Score"
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_delay": 2000,
+        "next": [
+            "Cook_Make_MAX"
+        ]
+    },
+    "dish_17": {
+        "max_hit": 1,
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "roi": [
+                    492,
+                    85,
+                    672,
+                    586
+                ],
+                "template": [
+                    "COOK/dish/dish_17.png"
+                ],
+                "threshold": 0.8,
+                "order_by": "Score"
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_delay": 2000,
+        "next": [
+            "Cook_Make_MAX"
+        ]
+    },
+    "dish_18": {
+        "max_hit": 1,
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "roi": [
+                    492,
+                    85,
+                    672,
+                    586
+                ],
+                "template": [
+                    "COOK/dish/dish_18.png"
+                ],
+                "threshold": 0.8,
+                "order_by": "Score"
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_delay": 2000,
+        "next": [
+            "Cook_Make_MAX"
+        ]
+    },
+    "dish_19": {
+        "max_hit": 1,
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "roi": [
+                    492,
+                    85,
+                    672,
+                    586
+                ],
+                "template": [
+                    "COOK/dish/dish_19.png"
+                ],
+                "threshold": 0.8,
+                "order_by": "Score"
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_delay": 2000,
+        "next": [
+            "Cook_Make_MAX"
+        ]
+    },
+    "dish_20": {
+        "max_hit": 1,
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "roi": [
+                    492,
+                    85,
+                    672,
+                    586
+                ],
+                "template": [
+                    "COOK/dish/dish_20.png"
+                ],
+                "threshold": 0.8,
+                "order_by": "Score"
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_delay": 2000,
+        "next": [
+            "Cook_Make_MAX"
+        ]
+    },
+    "dish_21": {
+        "max_hit": 1,
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "roi": [
+                    492,
+                    85,
+                    672,
+                    586
+                ],
+                "template": [
+                    "COOK/dish/dish_21.png"
+                ],
+                "threshold": 0.8,
+                "order_by": "Score"
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_delay": 2000,
+        "next": [
+            "Cook_Make_MAX"
+        ]
+    },
+    "dish_22": {
+        "max_hit": 1,
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "roi": [
+                    492,
+                    85,
+                    672,
+                    586
+                ],
+                "template": [
+                    "COOK/dish/dish_22.png"
+                ],
+                "threshold": 0.8,
+                "order_by": "Score"
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_delay": 2000,
+        "next": [
+            "Cook_Make_MAX"
+        ]
+    },
+    "Cook_Settle": {
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    640,
+                    360,
+                    1,
+                    1
+                ]
+            }
+        },
+        "post_delay": 3500,
+        "next": [
+            "Cook_ReturnToList"
+        ]
+    },
+    "Cook_ReturnToList": {
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    118,
+                    34,
+                    1,
+                    1
+                ]
+            }
+        },
+        "post_delay": 2500,
+        "next": [
+            "dish_01",
+            "dish_02",
+            "dish_03",
+            "dish_04",
+            "dish_05",
+            "dish_06",
+            "dish_07",
+            "dish_08",
+            "dish_09",
+            "dish_10",
+            "dish_11",
+            "dish_12",
+            "dish_13",
+            "dish_14",
+            "dish_15",
+            "dish_16",
+            "dish_17",
+            "dish_18",
+            "dish_19",
+            "dish_20",
+            "dish_21",
+            "dish_22",
+            "Cook_Back"
+        ]
     },
     "Cook_ReturnHome": {
         "recognition": {
@@ -568,488 +1129,6 @@
             "position": {
                 "x": 2427,
                 "y": 2553
-            }
-        }
-    },
-    "Cook_dish_01": {
-        "max_hit": 1,
-        "recognition": {
-            "type": "TemplateMatch",
-            "param": {
-                "roi": [
-                    480,
-                    80,
-                    700,
-                    600
-                ],
-                "template": [
-                    "COOK/dish/dish_01.png"
-                ],
-                "threshold": 0.7
-            }
-        },
-        "action": {
-            "type": "Click"
-        },
-        "post_delay": 1200,
-        "focus": "料理01：冰镇甜点（5星）材料：樱桃/巧克力/白糖/肉桂。图标模板待截图：COOK/dish/Cook_dish_01.png",
-        "next": [
-            "Cook_Make_MAX"
-        ],
-        "$__mpe_code": {
-            "position": {
-                "x": 1366,
-                "y": 591
-            }
-        }
-    },
-    "Cook_dish_02": {
-        "max_hit": 1,
-        "recognition": {
-            "type": "TemplateMatch",
-            "param": {
-                "roi": [
-                    480,
-                    80,
-                    700,
-                    600
-                ],
-                "template": [
-                    "COOK/dish/dish_02.png"
-                ],
-                "threshold": 0.7
-            }
-        },
-        "action": {
-            "type": "Click"
-        },
-        "post_delay": 1200,
-        "focus": "料理02：特瑞丝派（5星）材料：小麦/黄油(奶油)/白糖(糖)/牛奶/肉桂。图标模板待截图：COOK/dish/Cook_dish_02.png",
-        "next": [
-            "Cook_Make_MAX"
-        ],
-        "$__mpe_code": {
-            "position": {
-                "x": 1380,
-                "y": 1131
-            }
-        }
-    },
-    "Cook_dish_03": {
-        "max_hit": 1,
-        "recognition": {
-            "type": "TemplateMatch",
-            "param": {
-                "roi": [
-                    480,
-                    80,
-                    700,
-                    600
-                ],
-                "template": [
-                    "COOK/dish/dish_03.png"
-                ],
-                "threshold": 0.7
-            }
-        },
-        "action": {
-            "type": "Click"
-        },
-        "post_delay": 1200,
-        "focus": "料理03：香草牛排（5星）材料：兽肉/草藥(香草)/盐/黄油/胡椒。图标模板待截图：COOK/dish/Cook_dish_03.png",
-        "next": [
-            "Cook_Make_MAX"
-        ],
-        "$__mpe_code": {
-            "position": {
-                "x": 1380,
-                "y": 1648
-            }
-        }
-    },
-    "Cook_dish_04": {
-        "max_hit": 1,
-        "recognition": {
-            "type": "TemplateMatch",
-            "param": {
-                "roi": [
-                    480,
-                    80,
-                    700,
-                    600
-                ],
-                "template": [
-                    "COOK/dish/dish_04.png"
-                ],
-                "threshold": 0.7
-            }
-        },
-        "action": {
-            "type": "Click"
-        },
-        "post_delay": 1200,
-        "focus": "料理04：橄榄油意面（5星）材料：小麦/橄榄油/虾(淡水蝦)/大蒜/胡椒。图标模板待截图：COOK/dish/Cook_dish_04.png",
-        "next": [
-            "Cook_Make_MAX"
-        ],
-        "$__mpe_code": {
-            "position": {
-                "x": 1380,
-                "y": 2165
-            }
-        }
-    },
-    "Cook_dish_05": {
-        "max_hit": 1,
-        "recognition": {
-            "type": "TemplateMatch",
-            "param": {
-                "roi": [
-                    480,
-                    80,
-                    700,
-                    600
-                ],
-                "template": [
-                    "COOK/dish/dish_05.png"
-                ],
-                "threshold": 0.7
-            }
-        },
-        "action": {
-            "type": "Click"
-        },
-        "post_delay": 1200,
-        "focus": "料理05：三明治便当（5星）材料：吐司/鸡蛋/番茄/美乃滋/胡椒。图标模板待截图：COOK/dish/Cook_dish_05.png",
-        "next": [
-            "Cook_Make_MAX"
-        ],
-        "$__mpe_code": {
-            "position": {
-                "x": 1380,
-                "y": 2682
-            }
-        }
-    },
-    "Cook_dish_06": {
-        "max_hit": 1,
-        "recognition": {
-            "type": "TemplateMatch",
-            "param": {
-                "roi": [
-                    480,
-                    80,
-                    700,
-                    600
-                ],
-                "template": [
-                    "COOK/dish/dish_06.png"
-                ],
-                "threshold": 0.7
-            }
-        },
-        "action": {
-            "type": "Click"
-        },
-        "post_delay": 1200,
-        "focus": "料理06：街头烤鸡肉串（5星）材料：鸡胸肉袋/洋葱/甜椒/蘑菇/胡椒。图标模板待截图：COOK/dish/Cook_dish_06.png",
-        "next": [
-            "Cook_Make_MAX"
-        ],
-        "$__mpe_code": {
-            "position": {
-                "x": 1380,
-                "y": 3199
-            }
-        }
-    },
-    "Cook_dish_07": {
-        "max_hit": 1,
-        "recognition": {
-            "type": "TemplateMatch",
-            "param": {
-                "roi": [
-                    480,
-                    80,
-                    700,
-                    600
-                ],
-                "template": [
-                    "COOK/dish/dish_07.png"
-                ],
-                "threshold": 0.7
-            }
-        },
-        "action": {
-            "type": "Click"
-        },
-        "post_delay": 1200,
-        "focus": "料理07：卢戈山参烤串（5星）材料：兽肉/蘑菇/甜椒/甜辣酱(辣醬)/卢戈山参。图标模板待截图：COOK/dish/Cook_dish_07.png",
-        "next": [
-            "Cook_Make_MAX"
-        ],
-        "$__mpe_code": {
-            "position": {
-                "x": 1375,
-                "y": 3656
-            }
-        }
-    },
-    "Cook_dish_08": {
-        "max_hit": 1,
-        "recognition": {
-            "type": "TemplateMatch",
-            "param": {
-                "roi": [
-                    480,
-                    80,
-                    700,
-                    600
-                ],
-                "template": [
-                    "COOK/dish/dish_08.png"
-                ],
-                "threshold": [
-                    0.8
-                ]
-            }
-        },
-        "action": {
-            "type": "Click"
-        },
-        "post_delay": 1200,
-        "focus": "料理08：煤炭饼干（5星）材料：黄油/白糖/小麦/鸡蛋/生命木炭。图标模板待截图：COOK/dish/Cook_dish_08.png",
-        "next": [
-            "Cook_Make_MAX"
-        ],
-        "$__mpe_code": {
-            "position": {
-                "x": 1380,
-                "y": 4174
-            }
-        }
-    },
-    "Cook_dish_09": {
-        "max_hit": 1,
-        "recognition": {
-            "type": "TemplateMatch",
-            "param": {
-                "roi": [
-                    480,
-                    80,
-                    700,
-                    600
-                ],
-                "template": [
-                    "COOK/dish/dish_09.png"
-                ],
-                "threshold": 0.7
-            }
-        },
-        "action": {
-            "type": "Click"
-        },
-        "post_delay": 1200,
-        "focus": "料理09：闪闪铁板虾（5星）材料：虾(淡水蝦)/蘑菇/番茄/橄榄油/闪光粉末。图标模板待截图：COOK/dish/Cook_dish_09.png",
-        "next": [
-            "Cook_Make_MAX"
-        ],
-        "$__mpe_code": {
-            "position": {
-                "x": 1380,
-                "y": 4691
-            }
-        }
-    },
-    "Cook_dish_10": {
-        "max_hit": 1,
-        "recognition": {
-            "type": "TemplateMatch",
-            "param": {
-                "roi": [
-                    480,
-                    80,
-                    700,
-                    600
-                ],
-                "template": [
-                    "COOK/dish/dish_10.png"
-                ],
-                "threshold": 0.7
-            }
-        },
-        "action": {
-            "type": "Click"
-        },
-        "post_delay": 1200,
-        "focus": "料理10：透明沙拉（5星）材料：豆子/洋葱/甜椒/橄榄油/透明蘑菇。图标模板待截图：COOK/dish/Cook_dish_10.png",
-        "next": [
-            "Cook_Make_MAX"
-        ],
-        "$__mpe_code": {
-            "position": {
-                "x": 1380,
-                "y": 5208
-            }
-        }
-    },
-    "Cook_dish_11": {
-        "max_hit": 1,
-        "recognition": {
-            "type": "TemplateMatch",
-            "param": {
-                "roi": [
-                    480,
-                    80,
-                    700,
-                    600
-                ],
-                "template": [
-                    "COOK/dish/dish_11.png"
-                ],
-                "threshold": 0.7
-            }
-        },
-        "action": {
-            "type": "Click"
-        },
-        "post_delay": 1200,
-        "focus": "料理11：地狱火紫菜包饭（5星）材料：吐司/辣椒/米/甜辣酱(辣醬)/包裝好的海苔。图标模板待截图：COOK/dish/Cook_dish_11.png",
-        "next": [
-            "Cook_Make_MAX"
-        ],
-        "$__mpe_code": {
-            "position": {
-                "x": 1380,
-                "y": 5725
-            }
-        }
-    },
-    "Cook_dish_12": {
-        "max_hit": 1,
-        "recognition": {
-            "type": "TemplateMatch",
-            "param": {
-                "roi": [
-                    480,
-                    80,
-                    700,
-                    600
-                ],
-                "template": [
-                    "COOK/dish/dish_12.png"
-                ],
-                "threshold": 0.7
-            }
-        },
-        "action": {
-            "type": "Click"
-        },
-        "post_delay": 1200,
-        "focus": "料理12：鱼子酱蛋包饭（3星）材料：鱼子酱罐头/鸡蛋/黄油。图标模板待截图：COOK/dish/Cook_dish_12.png",
-        "next": [
-            "Cook_Make_MAX"
-        ],
-        "$__mpe_code": {
-            "position": {
-                "x": 1380,
-                "y": 6242
-            }
-        }
-    },
-    "Cook_dish_13": {
-        "max_hit": 1,
-        "recognition": {
-            "type": "TemplateMatch",
-            "param": {
-                "roi": [
-                    480,
-                    80,
-                    700,
-                    600
-                ],
-                "template": [
-                    "COOK/dish/dish_13.png"
-                ],
-                "threshold": 0.7
-            }
-        },
-        "action": {
-            "type": "Click"
-        },
-        "post_delay": 1200,
-        "focus": "料理13：蜂蜜黄油杏仁（3星）材料：杏仁/蜂蜜/黄油。图标模板待截图：COOK/dish/Cook_dish_13.png",
-        "next": [
-            "Cook_Make_MAX"
-        ],
-        "$__mpe_code": {
-            "position": {
-                "x": 1380,
-                "y": 6759
-            }
-        }
-    },
-    "Cook_dish_14": {
-        "max_hit": 1,
-        "recognition": {
-            "type": "TemplateMatch",
-            "param": {
-                "roi": [
-                    480,
-                    80,
-                    700,
-                    600
-                ],
-                "template": [
-                    "COOK/dish/dish_14.png"
-                ],
-                "threshold": 0.7
-            }
-        },
-        "action": {
-            "type": "Click"
-        },
-        "post_delay": 1200,
-        "focus": "料理14：炙烤鱼板棒（3星）材料：辣椒/雷瓦汀火腿/辣椒素。图标模板待截图：COOK/dish/Cook_dish_14.png",
-        "next": [
-            "Cook_Make_MAX"
-        ],
-        "$__mpe_code": {
-            "position": {
-                "x": 1380,
-                "y": 7276
-            }
-        }
-    },
-    "Cook_dish_15": {
-        "max_hit": 1,
-        "recognition": {
-            "type": "TemplateMatch",
-            "param": {
-                "roi": [
-                    480,
-                    80,
-                    700,
-                    600
-                ],
-                "template": [
-                    "COOK/dish/dish_15.png"
-                ],
-                "threshold": 0.7
-            }
-        },
-        "action": {
-            "type": "Click"
-        },
-        "post_delay": 1200,
-        "focus": "料理15：巧克力鸡尾酒（2星）材料：巧克力/白糖。图标模板待截图：COOK/dish/Cook_dish_15.png",
-        "next": [
-            "Cook_Make_MAX"
-        ],
-        "$__mpe_code": {
-            "position": {
-                "x": 1343,
-                "y": 120
             }
         }
     },

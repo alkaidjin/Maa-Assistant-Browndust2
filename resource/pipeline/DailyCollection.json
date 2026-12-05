@@ -3,14 +3,14 @@
         "$__mpe_code": {
             "prefix": "",
             "coordinateMode": "absolute-v1",
-            "lastSyncTime": 1796386799541,
+            "lastSyncTime": 1796480729363,
             "isModifiedExternally": false,
             "isDeleted": false,
             "filePath": "F:\\MABd2v26.09.5\\resource\\pipeline\\DailyCollection.json",
             "savedViewport": {
-                "x": -4200,
-                "y": 421,
-                "zoom": 0.79
+                "x": -6421,
+                "y": 161,
+                "zoom": 1.04
             },
             "filename": "DailyCollection",
             "version": "v2.1.0"
@@ -29,10 +29,10 @@
             "type": "OCR",
             "param": {
                 "roi": [
-                    1026,
-                    669,
-                    109,
-                    29
+                    968,
+                    667,
+                    156,
+                    34
                 ],
                 "expected": [
                     "一键进行",
