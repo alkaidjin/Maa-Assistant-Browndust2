@@ -2,7 +2,7 @@
     "interface_version": 2,
     "name": "MaaBrownDust2",
     "description": "MaaBrownDust2",
-    "version": "v26.12.2",
+    "version": "v26.12.3",
     "license": "misc/LICENSE_SHORT.md",
     "welcome": "README.md",
     "icon": "misc/MaaEnd-Tiny.png",
@@ -106,6 +106,7 @@
         "tasks/EvilCastle.json",
         "tasks/WarcraftShop.json",
         "tasks/AbsorpAssembleCombined.json",
-        "tasks/MapTrade.json"
+        "tasks/MapTrade.json",
+        "tasks/InfiniteGacha.json"
     ]
 }

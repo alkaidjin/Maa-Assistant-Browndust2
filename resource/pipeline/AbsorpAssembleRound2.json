@@ -3,14 +3,14 @@
         "$__mpe_code": {
             "prefix": "",
             "coordinateMode": "absolute-v1",
-            "lastSyncTime": 1796381154107,
+            "lastSyncTime": 1797163312692,
             "isModifiedExternally": false,
             "isDeleted": false,
             "filePath": "F:\\MABd2v26.09.5\\resource\\pipeline\\AbsorpAssembleRound2.json",
             "savedViewport": {
-                "x": 2218,
-                "y": -402,
-                "zoom": 1.06
+                "x": 519,
+                "y": 144,
+                "zoom": 0.2
             },
             "filename": "AbsorpAssembleRound2",
             "version": "v2.1.0"
@@ -149,14 +149,15 @@
         }
     },
     "C4_1": {
+        "max_hit": 2,
         "recognition": {
             "type": "OCR",
             "param": {
                 "roi": [
-                    442,
-                    570,
-                    75,
-                    24
+                    552,
+                    536,
+                    132,
+                    39
                 ],
                 "expected": [
                     "角色",
@@ -167,13 +168,15 @@
         "action": {
             "type": "Click"
         },
+        "post_delay": 1500,
         "next": [
-            "C4_2"
+            "C4_2",
+            "C4_1"
         ],
         "$__mpe_code": {
             "position": {
-                "x": -515,
-                "y": 3396
+                "x": -494,
+                "y": 3473
             }
         }
     },
@@ -182,10 +185,10 @@
             "type": "TemplateMatch",
             "param": {
                 "roi": [
-                    293,
-                    613,
-                    338,
-                    74
+                    360,
+                    588,
+                    167,
+                    72
                 ],
                 "template": [
                     "Absorb/C4.png"
@@ -204,7 +207,8 @@
             }
         },
         "next": [
-            "传送阵2"
+            "传送阵2",
+            "C4_2"
         ],
         "$__mpe_code": {
             "position": {
@@ -389,10 +393,10 @@
             "type": "TemplateMatch",
             "param": {
                 "roi": [
-                    551,
-                    610,
-                    673,
-                    78
+                    530,
+                    588,
+                    167,
+                    72
                 ],
                 "template": [
                     "Absorb/S15.png"
@@ -423,35 +427,6 @@
             "position": {
                 "x": -210,
                 "y": 2846
-            }
-        }
-    },
-    "S15_Swipe": {
-        "action": {
-            "type": "Swipe",
-            "param": {
-                "begin": [
-                    1023,
-                    625
-                ],
-                "end": [
-                    [
-                        184,
-                        625
-                    ]
-                ],
-                "end_hold": [
-                    1000
-                ]
-            }
-        },
-        "next": [
-            "S15_1"
-        ],
-        "$__mpe_code": {
-            "position": {
-                "x": -490,
-                "y": 3062
             }
         }
     },
@@ -541,10 +516,10 @@
             "type": "TemplateMatch",
             "param": {
                 "roi": [
-                    46,
-                    611,
-                    108,
-                    77
+                    54,
+                    594,
+                    93,
+                    66
                 ],
                 "template": [
                     "Absorb/S1.png"
@@ -625,10 +600,10 @@
             "type": "TemplateMatch",
             "param": {
                 "roi": [
-                    57,
-                    614,
-                    332,
-                    69
+                    137,
+                    588,
+                    167,
+                    72
                 ],
                 "template": [
                     "Absorb/S2.png"
@@ -707,10 +682,10 @@
             "type": "TemplateMatch",
             "param": {
                 "roi": [
-                    178,
-                    614,
-                    328,
-                    74
+                    137,
+                    588,
+                    167,
+                    72
                 ],
                 "template": [
                     "Absorb/S3.png"
@@ -789,10 +764,10 @@
             "type": "TemplateMatch",
             "param": {
                 "roi": [
-                    296,
-                    619,
-                    331,
-                    65
+                    137,
+                    588,
+                    167,
+                    72
                 ],
                 "template": [
                     "Absorb/S4.png"
@@ -871,10 +846,10 @@
             "type": "TemplateMatch",
             "param": {
                 "roi": [
-                    416,
-                    617,
-                    332,
-                    68
+                    137,
+                    588,
+                    167,
+                    72
                 ],
                 "template": [
                     "Absorb/S5.png"
@@ -985,12 +960,13 @@
             "Absort2",
             "KillMoster2",
             "Call12",
+            "TransferArray2",
             "传送判定_2"
         ],
         "$__mpe_code": {
             "position": {
-                "x": 1083,
-                "y": 441
+                "x": 1015,
+                "y": 380
             }
         }
     },
@@ -1249,6 +1225,42 @@
             }
         }
     },
+    "右滑卡带栏两次_R2": {
+        "action": {
+            "type": "Swipe",
+            "param": {
+                "begin": [
+                    1119,
+                    623,
+                    1,
+                    1
+                ],
+                "end": [
+                    [
+                        519,
+                        641,
+                        1,
+                        1
+                    ]
+                ],
+                "end_hold": [
+                    1000
+                ]
+            }
+        },
+        "repeat": 4,
+        "repeat_delay": 1500,
+        "post_delay": 1500,
+        "next": [
+            "S15_1"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": -493,
+                "y": 3051
+            }
+        }
+    },
     "换卡_10": {
         "max_hit": 1,
         "recognition": {
@@ -1274,8 +1286,8 @@
         ],
         "$__mpe_code": {
             "position": {
-                "x": -766,
-                "y": 2670
+                "x": -812,
+                "y": 2603
             }
         }
     },
@@ -1300,7 +1312,7 @@
             "type": "Click"
         },
         "next": [
-            "S15_Swipe"
+            "右滑卡带栏两次_R2"
         ],
         "$__mpe_code": {
             "position": {

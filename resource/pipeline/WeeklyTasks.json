@@ -3,14 +3,14 @@
         "$__mpe_code": {
             "prefix": "",
             "coordinateMode": "absolute-v1",
-            "lastSyncTime": 1796318470861,
+            "lastSyncTime": 1797159896589,
             "isModifiedExternally": false,
             "isDeleted": false,
             "filePath": "F:\\MABd2v26.09.5\\resource\\pipeline\\WeeklyTasks.json",
             "savedViewport": {
-                "x": -571,
-                "y": 566,
-                "zoom": 0.24
+                "x": -2824,
+                "y": 891,
+                "zoom": 0.82
             },
             "filename": "WeeklyTasks",
             "version": "v2.1.0"
@@ -116,13 +116,14 @@
         "repeat_delay": 500,
         "post_delay": 3000,
         "next": [
+            "[JumpBack]末日之书创造新纪录确认",
             "EnterBag_WM",
             "[JumpBack]StartGame"
         ],
         "$__mpe_code": {
             "position": {
-                "x": 3752,
-                "y": -648
+                "x": 3753,
+                "y": -804
             }
         }
     },
@@ -340,6 +341,35 @@
             }
         }
     },
+    "从周任务进入末日之书": {
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "roi": [
+                    427,
+                    635,
+                    56,
+                    62
+                ],
+                "template": [
+                    "Mission/MISSIONS.png"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_delay": 3000,
+        "next": [
+            "每周任务"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 1432,
+                "y": -668
+            }
+        }
+    },
     "制作佣兵剑": {
         "recognition": {
             "type": "TemplateMatch",
@@ -428,6 +458,74 @@
             }
         }
     },
+    "挑战末日之书战斗": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    462,
+                    100,
+                    113,
+                    549
+                ],
+                "expected": [
+                    "末日之书"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click",
+            "param": {
+                "target_offset": [
+                    692,
+                    35,
+                    -109,
+                    -17
+                ]
+            }
+        },
+        "next": [
+            "Loading_LN"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 2208,
+                "y": -662
+            }
+        }
+    },
+    "每周任务": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    161,
+                    136,
+                    60,
+                    23
+                ],
+                "expected": [
+                    "每周任务",
+                    "每周",
+                    "任务"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_delay": 3000,
+        "next": [
+            "挑战末日之书战斗",
+            "滑动每周任务列表"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 1694,
+                "y": -661
+            }
+        }
+    },
     "滑到N级装备": {
         "max_hit": 3,
         "action": {
@@ -460,6 +558,44 @@
             "position": {
                 "x": 4785,
                 "y": -636
+            }
+        }
+    },
+    "滑动每周任务列表": {
+        "max_hit": 2,
+        "action": {
+            "type": "Swipe",
+            "param": {
+                "begin": [
+                    530,
+                    592,
+                    1,
+                    1
+                ],
+                "end": [
+                    [
+                        530,
+                        187,
+                        1,
+                        1
+                    ]
+                ],
+                "end_hold": [
+                    1000
+                ]
+            }
+        },
+        "next": [
+            "挑战末日之书战斗",
+            "滑动每周任务列表"
+        ],
+        "on_error": [
+            "StartGame"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 1955,
+                "y": -665
             }
         }
     },
@@ -561,138 +697,11 @@
             }
         }
     },
-    "从周任务进入末日之书": {
-        "recognition": {
-            "type": "TemplateMatch",
-            "param": {
-                "roi": [
-                    427,
-                    635,
-                    56,
-                    62
-                ],
-                "template": [
-                    "Mission/MISSIONS.png"
-                ]
-            }
-        },
-        "action": {
-            "type": "Click"
-        },
-        "post_delay": 3000,
-        "next": [
-            "每周任务"
-        ],
+    "$__mpe_external_末日之书创造新纪录确认_WeeklyTasks": {
         "$__mpe_code": {
             "position": {
-                "x": 1432,
-                "y": -668
-            }
-        }
-    },
-    "每周任务": {
-        "recognition": {
-            "type": "OCR",
-            "param": {
-                "roi": [
-                    161,
-                    136,
-                    60,
-                    23
-                ],
-                "expected": [
-                    "每周任务",
-                    "每周",
-                    "任务"
-                ]
-            }
-        },
-        "action": {
-            "type": "Click"
-        },
-        "post_delay": 3000,
-        "next": [
-            "挑战末日之书战斗",
-            "滑动每周任务列表"
-        ],
-        "$__mpe_code": {
-            "position": {
-                "x": 1694,
-                "y": -661
-            }
-        }
-    },
-    "挑战末日之书战斗": {
-        "recognition": {
-            "type": "OCR",
-            "param": {
-                "roi": [
-                    462,
-                    100,
-                    113,
-                    549
-                ],
-                "expected": [
-                    "末日之书"
-                ]
-            }
-        },
-        "action": {
-            "type": "Click",
-            "param": {
-                "target_offset": [
-                    692,
-                    35,
-                    -109,
-                    -17
-                ]
-            }
-        },
-        "next": [
-            "Loading_LN"
-        ],
-        "$__mpe_code": {
-            "position": {
-                "x": 2208,
-                "y": -662
-            }
-        }
-    },
-    "滑动每周任务列表": {
-        "max_hit": 2,
-        "action": {
-            "type": "Swipe",
-            "param": {
-                "begin": [
-                    530,
-                    592,
-                    1,
-                    1
-                ],
-                "end": [
-                    [
-                        530,
-                        187,
-                        1,
-                        1
-                    ]
-                ],
-                "end_hold": [
-                    1000
-                ]
-            }
-        },
-        "next": [
-            "挑战末日之书战斗",
-            "滑动每周任务列表"
-        ],
-        "on_error": [
-            "StartGame"
-        ],
-        "$__mpe_code": {
-            "position": {
-                "x": 1955,
-                "y": -665
+                "x": 4084,
+                "y": -792
             }
         }
     }

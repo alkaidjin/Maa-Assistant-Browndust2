@@ -3,14 +3,14 @@
         "$__mpe_code": {
             "prefix": "",
             "coordinateMode": "absolute-v1",
-            "lastSyncTime": 1796381116846,
+            "lastSyncTime": 1797163306268,
             "isModifiedExternally": false,
             "isDeleted": false,
             "filePath": "F:\\MABd2v26.09.5\\resource\\pipeline\\AbsorpAssemble.json",
             "savedViewport": {
-                "x": 2040,
-                "y": 815,
-                "zoom": 0.92
+                "x": 318,
+                "y": 456,
+                "zoom": 0.41
             },
             "filename": "AbsorpAssemble",
             "version": "v2.1.0"
@@ -30,14 +30,15 @@
             "type": "TemplateMatch",
             "param": {
                 "roi": [
-                    319,
-                    609,
-                    127,
+                    400,
+                    576,
+                    334,
                     82
                 ],
                 "template": [
                     "Absorb/13RD.png"
-                ]
+                ],
+                "order_by": "Score"
             }
         },
         "pre_delay": 1000,
@@ -70,14 +71,15 @@
             "type": "TemplateMatch",
             "param": {
                 "roi": [
-                    670,
-                    599,
-                    135,
-                    96
+                    550,
+                    576,
+                    334,
+                    82
                 ],
                 "template": [
                     "Absorb/16th.png"
-                ]
+                ],
+                "order_by": "Score"
             }
         },
         "action": {
@@ -98,8 +100,8 @@
         ],
         "$__mpe_code": {
             "position": {
-                "x": 228,
-                "y": 964
+                "x": 224,
+                "y": 996
             }
         }
     },
@@ -109,14 +111,15 @@
             "type": "TemplateMatch",
             "param": {
                 "roi": [
-                    795,
-                    604,
-                    129,
-                    87
+                    650,
+                    576,
+                    334,
+                    82
                 ],
                 "template": [
                     "Absorb/17th.png"
-                ]
+                ],
+                "order_by": "Score"
             }
         },
         "action": {
@@ -432,6 +435,7 @@
             "Absort",
             "KillMoster",
             "Call",
+            "TransferArray",
             "传送判定"
         ],
         "$__mpe_code": {
@@ -664,13 +668,15 @@
             "type": "OCR",
             "param": {
                 "roi": [
-                    443,
-                    574,
-                    79,
-                    21
+                    552,
+                    536,
+                    132,
+                    39
                 ],
                 "expected": [
-                    "角色游戏卡"
+                    "角色游戏卡",
+                    "角色",
+                    "游戏卡"
                 ]
             }
         },
@@ -852,32 +858,35 @@
             "type": "Swipe",
             "param": {
                 "begin": [
-                    1000,
-                    647
+                    1079,
+                    621,
+                    1,
+                    1
                 ],
                 "end": [
                     [
-                        338,
-                        647
+                        240,
+                        631,
+                        1,
+                        1
                     ]
                 ],
                 "end_hold": [
-                    200
+                    1000
                 ]
             }
         },
-        "repeat": 2,
-        "repeat_delay": 500,
+        "repeat": 4,
+        "repeat_delay": 1000,
         "post_delay": 1500,
         "next": [
-            "13章",
             "16章",
             "17章"
         ],
         "$__mpe_code": {
             "position": {
-                "x": -78,
-                "y": 965
+                "x": -91,
+                "y": 952
             }
         }
     },
@@ -966,7 +975,7 @@
         "post_delay": 1500,
         "next": [
             "换卡_3",
-            "右滑卡带栏两次"
+            "13章"
         ],
         "$__mpe_code": {
             "position": {
@@ -1105,14 +1114,15 @@
             "type": "TemplateMatch",
             "param": {
                 "roi": [
-                    156,
-                    598,
-                    127,
-                    95
+                    161,
+                    596,
+                    113,
+                    65
                 ],
                 "template": [
                     "Absorb/huopian.png"
-                ]
+                ],
+                "order_by": "Score"
             }
         },
         "action": {
@@ -1208,14 +1218,15 @@
             "type": "TemplateMatch",
             "param": {
                 "roi": [
-                    1006,
-                    604,
-                    113,
-                    93
+                    51,
+                    576,
+                    334,
+                    82
                 ],
                 "template": [
                     "Absorb/NINTH.png"
-                ]
+                ],
+                "order_by": "Score"
             }
         },
         "pre_delay": 1000,
@@ -1290,17 +1301,18 @@
             "type": "TemplateMatch",
             "param": {
                 "roi": [
-                    699,
-                    608,
-                    245,
-                    80
+                    712,
+                    581,
+                    222,
+                    84
                 ],
                 "template": [
                     "Absorb/SEVENTH.png"
                 ],
                 "threshold": [
                     0.8
-                ]
+                ],
+                "order_by": "Score"
             }
         },
         "action": {
@@ -1308,6 +1320,7 @@
         },
         "post_delay": 9000,
         "next": [
+            "第七章5",
             "GetDaily_2",
             "传送阵",
             "位置纠正1",
@@ -1406,14 +1419,15 @@
             "type": "TemplateMatch",
             "param": {
                 "roi": [
-                    881,
-                    592,
-                    124,
-                    108
+                    51,
+                    576,
+                    334,
+                    82
                 ],
                 "template": [
                     "Absorb/EIGHTH.png"
-                ]
+                ],
+                "order_by": "Score"
             }
         },
         "pre_delay": 1000,
@@ -1437,8 +1451,8 @@
         ],
         "$__mpe_code": {
             "position": {
-                "x": 245,
-                "y": -399
+                "x": 255,
+                "y": -422
             }
         }
     },

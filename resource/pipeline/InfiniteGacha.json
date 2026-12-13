@@ -1,0 +1,620 @@
+{
+    "确认返回主页": {
+        "max_hit": 3,
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    630,
+                    413,
+                    131,
+                    60
+                ],
+                "expected": [
+                    "确认"
+                ],
+                "threshold": 0.6
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_delay": 2500,
+        "next": [
+            "确认返回主页",
+            "StartGame"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 5683,
+                "y": 1325
+            }
+        }
+    },
+    "任务异常返回主页": {
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    115,
+                    33,
+                    1,
+                    1
+                ]
+            }
+        },
+        "post_delay": 4000,
+        "next": [
+            "确认返回主页"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 5383,
+                "y": 1334
+            }
+        }
+    },
+    "五星_2": {
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "roi": [
+                    240,
+                    425,
+                    790,
+                    32
+                ],
+                "template": [
+                    "GACHA/5star.png"
+                ],
+                "threshold": 0.88,
+                "order_by": "Score",
+                "index": 1
+            }
+        },
+        "rate_limit": 100,
+        "next": [
+            "结算_确定结果"
+        ],
+        "on_error": [
+            "任务异常停止任务动作"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 4445,
+                "y": 349
+            }
+        }
+    },
+    "五星_3": {
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "roi": [
+                    240,
+                    425,
+                    790,
+                    32
+                ],
+                "template": [
+                    "GACHA/5star.png"
+                ],
+                "threshold": 0.88,
+                "order_by": "Score",
+                "index": 2
+            }
+        },
+        "rate_limit": 100,
+        "next": [
+            "结算_确定结果"
+        ],
+        "on_error": [
+            "任务异常停止任务动作"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 4693,
+                "y": 519
+            }
+        }
+    },
+    "五星_4": {
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "roi": [
+                    240,
+                    425,
+                    790,
+                    32
+                ],
+                "template": [
+                    "GACHA/5star.png"
+                ],
+                "threshold": 0.88,
+                "order_by": "Score",
+                "index": 3
+            }
+        },
+        "rate_limit": 100,
+        "next": [
+            "结算_确定结果"
+        ],
+        "on_error": [
+            "任务异常停止任务动作"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 4978,
+                "y": 669
+            }
+        }
+    },
+    "五星_5": {
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "roi": [
+                    240,
+                    425,
+                    790,
+                    32
+                ],
+                "template": [
+                    "GACHA/5star.png"
+                ],
+                "threshold": 0.88,
+                "order_by": "Score",
+                "index": 4
+            }
+        },
+        "rate_limit": 100,
+        "next": [
+            "结算_确定结果"
+        ],
+        "on_error": [
+            "任务异常停止任务动作"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 4452,
+                "y": 809
+            }
+        }
+    },
+    "再抽一次": {
+        "max_hit": 8000,
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    901,
+                    631,
+                    144,
+                    69
+                ],
+                "expected": [
+                    "再抽",
+                    "一次"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    974,
+                    670,
+                    1,
+                    1
+                ]
+            }
+        },
+        "post_delay": 3500,
+        "next": [
+            "确认再抽一次"
+        ],
+        "on_error": [
+            "任务异常停止任务动作"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 3802,
+                "y": 985
+            }
+        }
+    },
+    "任务异常停止任务动作": {
+        "focus": {
+            "Node.Action.Starting": {
+                "content": "【无限抽抽乐】抽卡循环出现异常或已达上限，已停止；请查看日志后手动决定是否继续。",
+                "display": [
+                    "log"
+                ]
+            }
+        },
+        "next": [
+            "任务异常返回主页"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 5106,
+                "y": 1295
+            }
+        }
+    },
+    "抽抽乐": {
+        "max_hit": 10,
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    78,
+                    654,
+                    61,
+                    49
+                ],
+                "expected": [
+                    "抽抽乐"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    108,
+                    658,
+                    1,
+                    1
+                ]
+            }
+        },
+        "post_delay": 3000,
+        "next": [
+            "抽抽乐",
+            "无限抽抽乐检查点"
+        ],
+        "on_error": [
+            "任务异常停止任务动作"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 3402,
+                "y": 174
+            }
+        }
+    },
+    "无限抽抽乐入口": {
+        "next": [
+            "抽抽乐",
+            "[JumpBack]StartGame"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 3104,
+                "y": 300
+            }
+        }
+    },
+    "无限抽抽乐检查点": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    517,
+                    282,
+                    197,
+                    50
+                ],
+                "expected": [
+                    "无限抽抽乐",
+                    "无限抽抽",
+                    "无限抽"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    1112,
+                    637,
+                    21,
+                    16
+                ]
+            }
+        },
+        "next": [
+            "确认之前结果消失"
+        ],
+        "on_error": [
+            "任务异常停止任务动作"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 3676,
+                "y": 163
+            }
+        }
+    },
+    "确认之前结果消失": {
+        "max_hit": 10,
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    673,
+                    437,
+                    49,
+                    27
+                ],
+                "expected": [
+                    "确认"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_delay": 1500,
+        "next": [
+            "确认之前结果消失",
+            "跳过动画"
+        ],
+        "on_error": [
+            "任务异常停止任务动作"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 3948,
+                "y": 157
+            }
+        }
+    },
+    "确认再抽一次": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    675,
+                    439,
+                    44,
+                    26
+                ],
+                "expected": [
+                    "确认"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    696,
+                    450,
+                    1,
+                    1
+                ]
+            }
+        },
+        "post_delay": 1500,
+        "next": [
+            "跳过动画",
+            "确认再抽一次"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 4092,
+                "y": 1003
+            }
+        }
+    },
+    "确认结算": {
+        "max_hit": 3,
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    630,
+                    413,
+                    131,
+                    60
+                ],
+                "expected": [
+                    "确认"
+                ],
+                "threshold": 0.6
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_delay": 2500,
+        "next": [
+            "确认结算",
+            "StartGame"
+        ],
+        "on_error": [
+            "StartGame"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 5443,
+                "y": -206
+            }
+        }
+    },
+    "结果页检查点": {
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "roi": [
+                    880,
+                    620,
+                    380,
+                    100
+                ],
+                "template": [
+                    "GACHA/again_btn.png"
+                ],
+                "threshold": 0.7,
+                "order_by": "Score"
+            }
+        },
+        "rate_limit": 300,
+        "next": [
+            "五星_5",
+            "五星_4",
+            "五星_3",
+            "五星_2",
+            "读取五星模版"
+        ],
+        "on_error": [
+            "重试_结果页",
+            "任务异常停止任务动作"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 5328,
+                "y": 594
+            }
+        }
+    },
+    "结算_确定结果": {
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    115,
+                    33,
+                    1,
+                    1
+                ]
+            }
+        },
+        "post_delay": 4000,
+        "next": [
+            "确认结算",
+            "StartGame"
+        ],
+        "on_error": [
+            "任务异常停止任务动作"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 5115,
+                "y": 79
+            }
+        }
+    },
+    "读取五星模版": {
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "roi": [
+                    240,
+                    425,
+                    790,
+                    32
+                ],
+                "template": [
+                    "GACHA/5star.png"
+                ],
+                "threshold": 0.88,
+                "order_by": "Score",
+                "index": 0
+            }
+        },
+        "rate_limit": 100,
+        "next": [
+            "结算_确定结果"
+        ],
+        "on_error": [
+            "任务异常停止任务动作"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 4766,
+                "y": -119
+            }
+        }
+    },
+    "跳过动画": {
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "roi": [
+                    1150,
+                    12,
+                    68,
+                    54
+                ],
+                "template": [
+                    "SKIPDRAW.png"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_delay": 800,
+        "rate_limit": 300,
+        "next": [
+            "跳过动画",
+            "结果页检查点"
+        ],
+        "on_error": [
+            "重试_结果页",
+            "任务异常停止任务动作"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 4243,
+                "y": 27
+            }
+        }
+    },
+    "重试_结果页": {
+        "max_hit": 30,
+        "post_delay": 2500,
+        "next": [
+            "跳过动画",
+            "结果页检查点"
+        ],
+        "on_error": [
+            "任务异常停止任务动作"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 5610,
+                "y": 834
+            }
+        }
+    },
+    "$__mpe_config_InfiniteGacha": {
+        "$__mpe_code": {
+            "prefix": "",
+            "coordinateMode": "absolute-v1",
+            "lastSyncTime": 1796573086396,
+            "isModifiedExternally": false,
+            "isDeleted": false,
+            "filePath": "F:\\MABd2v26.09.5\\resource\\pipeline\\Infinite Gacha.json",
+            "savedViewport": {
+                "x": -2909,
+                "y": -265,
+                "zoom": 0.62
+            },
+            "filename": "InfiniteGacha",
+            "version": "v2.1.0"
+        }
+    },
+    "$__mpe_external_StartGame_InfiniteGacha": {
+        "$__mpe_code": {
+            "position": {
+                "x": 6018,
+                "y": 442
+            }
+        }
+    }
+}

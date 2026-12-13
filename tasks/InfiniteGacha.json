@@ -1,0 +1,253 @@
+{
+    "task": [
+        {
+            "name": "InfiniteGacha",
+            "label": "活动-无限抽抽乐",
+            "entry": "无限抽抽乐入口",
+            "description": "活动限定：部分活动开放「无限抽抽乐」——可以无限次抽，抽到满意结果再退出（返回键会自动保留结果）。\n流程：进活动页 → 抽一次 → 跳过动画 → 数这一轮出了几个五星（降序扫描，取到的就是真实个数）→ 达到设定个数就退出抽卡页，没达到就点「再抽一次」继续。每轮数完日志栏会有一行「本轮 N 个五星角色，达成/未达成」。\n选项里选「几个五星就停」：3 / 4 / 5 个，默认 3 个。\n长期挂机说明：总抽取轮数有上限（8000 轮），到上限或循环异常时会自动停止并回主页，不会卡死。",
+            "controller": [
+                "Win32",
+                "Win32-Window",
+                "Win32-Front"
+            ],
+            "pipeline_override": {
+                "无限抽抽乐入口": {
+                    "focus": {
+                        "Node.Action.Starting": {
+                            "content": "【无限抽抽乐】开始：进入活动页抽卡",
+                            "display": [
+                                "log"
+                            ]
+                        }
+                    }
+                }
+            },
+            "option": [
+                "停止条件"
+            ]
+        }
+    ],
+    "option": {
+        "停止条件": {
+            "type": "select",
+            "label": "抽到几个五星（UR）就停止并结算",
+            "description": "一般 3 个以上才划算，默认 3 个。\n该活动每轮 10 连保底 1 个五星，所以每轮至少会数到 1 个；数完会打一条绿字：\n「本轮 N 个五星角色，已达成目标（K 个），退出抽卡」或「…未达成目标（需 K 个），继续下一轮」。",
+            "default_case": "UR3",
+            "cases": [
+                {
+                    "name": "UR3",
+                    "label": "出 3 个五星",
+                    "pipeline_override": {
+                        "五星_5": {
+                            "next": [
+                                "结算_确定结果"
+                            ],
+                            "focus": {
+                                "Node.Action.Starting": {
+                                    "content": "【无限抽抽乐】本轮 5 个五星角色，已达成目标（3 个），退出抽卡",
+                                    "display": [
+                                        "log"
+                                    ]
+                                }
+                            }
+                        },
+                        "五星_4": {
+                            "next": [
+                                "结算_确定结果"
+                            ],
+                            "focus": {
+                                "Node.Action.Starting": {
+                                    "content": "【无限抽抽乐】本轮 4 个五星角色，已达成目标（3 个），退出抽卡",
+                                    "display": [
+                                        "log"
+                                    ]
+                                }
+                            }
+                        },
+                        "五星_3": {
+                            "next": [
+                                "结算_确定结果"
+                            ],
+                            "focus": {
+                                "Node.Action.Starting": {
+                                    "content": "【无限抽抽乐】本轮 3 个五星角色，已达成目标（3 个），退出抽卡",
+                                    "display": [
+                                        "log"
+                                    ]
+                                }
+                            }
+                        },
+                        "五星_2": {
+                            "next": [
+                                "再抽一次"
+                            ],
+                            "focus": {
+                                "Node.Action.Starting": {
+                                    "content": "【无限抽抽乐】本轮 2 个五星角色，未达成目标（需 3 个），继续下一轮",
+                                    "display": [
+                                        "log"
+                                    ]
+                                }
+                            }
+                        },
+                        "读取五星模版": {
+                            "next": [
+                                "再抽一次"
+                            ],
+                            "focus": {
+                                "Node.Action.Starting": {
+                                    "content": "【无限抽抽乐】本轮 1 个五星角色，未达成目标（需 3 个），继续下一轮",
+                                    "display": [
+                                        "log"
+                                    ]
+                                }
+                            }
+                        }
+                    }
+                },
+                {
+                    "name": "UR4",
+                    "label": "出 4 个五星",
+                    "pipeline_override": {
+                        "五星_5": {
+                            "next": [
+                                "结算_确定结果"
+                            ],
+                            "focus": {
+                                "Node.Action.Starting": {
+                                    "content": "【无限抽抽乐】本轮 5 个五星角色，已达成目标（4 个），退出抽卡",
+                                    "display": [
+                                        "log"
+                                    ]
+                                }
+                            }
+                        },
+                        "五星_4": {
+                            "next": [
+                                "结算_确定结果"
+                            ],
+                            "focus": {
+                                "Node.Action.Starting": {
+                                    "content": "【无限抽抽乐】本轮 4 个五星角色，已达成目标（4 个），退出抽卡",
+                                    "display": [
+                                        "log"
+                                    ]
+                                }
+                            }
+                        },
+                        "五星_3": {
+                            "next": [
+                                "再抽一次"
+                            ],
+                            "focus": {
+                                "Node.Action.Starting": {
+                                    "content": "【无限抽抽乐】本轮 3 个五星角色，未达成目标（需 4 个），继续下一轮",
+                                    "display": [
+                                        "log"
+                                    ]
+                                }
+                            }
+                        },
+                        "五星_2": {
+                            "next": [
+                                "再抽一次"
+                            ],
+                            "focus": {
+                                "Node.Action.Starting": {
+                                    "content": "【无限抽抽乐】本轮 2 个五星角色，未达成目标（需 4 个），继续下一轮",
+                                    "display": [
+                                        "log"
+                                    ]
+                                }
+                            }
+                        },
+                        "读取五星模版": {
+                            "next": [
+                                "再抽一次"
+                            ],
+                            "focus": {
+                                "Node.Action.Starting": {
+                                    "content": "【无限抽抽乐】本轮 1 个五星角色，未达成目标（需 4 个），继续下一轮",
+                                    "display": [
+                                        "log"
+                                    ]
+                                }
+                            }
+                        }
+                    }
+                },
+                {
+                    "name": "UR5",
+                    "label": "出 5 个五星",
+                    "pipeline_override": {
+                        "五星_5": {
+                            "next": [
+                                "结算_确定结果"
+                            ],
+                            "focus": {
+                                "Node.Action.Starting": {
+                                    "content": "【无限抽抽乐】本轮 5 个五星角色，已达成目标（5 个），退出抽卡",
+                                    "display": [
+                                        "log"
+                                    ]
+                                }
+                            }
+                        },
+                        "五星_4": {
+                            "next": [
+                                "再抽一次"
+                            ],
+                            "focus": {
+                                "Node.Action.Starting": {
+                                    "content": "【无限抽抽乐】本轮 4 个五星角色，未达成目标（需 5 个），继续下一轮",
+                                    "display": [
+                                        "log"
+                                    ]
+                                }
+                            }
+                        },
+                        "五星_3": {
+                            "next": [
+                                "再抽一次"
+                            ],
+                            "focus": {
+                                "Node.Action.Starting": {
+                                    "content": "【无限抽抽乐】本轮 3 个五星角色，未达成目标（需 5 个），继续下一轮",
+                                    "display": [
+                                        "log"
+                                    ]
+                                }
+                            }
+                        },
+                        "五星_2": {
+                            "next": [
+                                "再抽一次"
+                            ],
+                            "focus": {
+                                "Node.Action.Starting": {
+                                    "content": "【无限抽抽乐】本轮 2 个五星角色，未达成目标（需 5 个），继续下一轮",
+                                    "display": [
+                                        "log"
+                                    ]
+                                }
+                            }
+                        },
+                        "读取五星模版": {
+                            "next": [
+                                "再抽一次"
+                            ],
+                            "focus": {
+                                "Node.Action.Starting": {
+                                    "content": "【无限抽抽乐】本轮 1 个五星角色，未达成目标（需 5 个），继续下一轮",
+                                    "display": [
+                                        "log"
+                                    ]
+                                }
+                            }
+                        }
+                    }
+                }
+            ]
+        }
+    }
+}

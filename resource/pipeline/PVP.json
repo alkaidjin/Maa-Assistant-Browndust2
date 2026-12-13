@@ -3,14 +3,14 @@
         "$__mpe_code": {
             "prefix": "",
             "coordinateMode": "absolute-v1",
-            "lastSyncTime": 1796481250812,
+            "lastSyncTime": 1796647773247,
             "isModifiedExternally": false,
             "isDeleted": false,
             "filePath": "F:\\MABd2v26.09.5\\resource\\pipeline\\PVP.json",
             "savedViewport": {
-                "x": -378,
-                "y": 121,
-                "zoom": 0.47
+                "x": -143,
+                "y": 971,
+                "zoom": 0.94
             },
             "filename": "PVP",
             "version": "v2.1.0"
@@ -27,8 +27,8 @@
     "$__mpe_external_魔兽赛季奖励确认_3_PVP": {
         "$__mpe_code": {
             "position": {
-                "x": 1684,
-                "y": -416
+                "x": 1584,
+                "y": -664
             }
         }
     },
@@ -417,7 +417,8 @@
             "Worship",
             "MovePVP",
             "SeasonReward",
-            "CorrectFirst"
+            "CorrectFirst",
+            "[JumpBack]PVP赛季结算确认"
         ],
         "$__mpe_code": {
             "position": {
@@ -911,6 +912,35 @@
             "position": {
                 "x": 2783,
                 "y": 110
+            }
+        }
+    },
+    "PVP赛季结算确认": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    781,
+                    541,
+                    137,
+                    34
+                ],
+                "expected": [
+                    "点击画面",
+                    "即可返回",
+                    "点击画面即可返回"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "repeat": 2,
+        "repeat_delay": 200,
+        "$__mpe_code": {
+            "position": {
+                "x": 1582,
+                "y": -576
             }
         }
     }

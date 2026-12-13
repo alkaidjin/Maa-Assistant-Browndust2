@@ -3,14 +3,14 @@
         "$__mpe_code": {
             "prefix": "",
             "coordinateMode": "absolute-v1",
-            "lastSyncTime": 1796318410952,
+            "lastSyncTime": 1797159450027,
             "isModifiedExternally": false,
             "isDeleted": false,
             "filePath": "F:\\MABd2v26.09.5\\resource\\pipeline\\RewardRoutine.json",
             "savedViewport": {
-                "x": 1158,
-                "y": -905,
-                "zoom": 2.16
+                "x": 587,
+                "y": 54,
+                "zoom": 0.36
             },
             "filename": "RewardRoutine",
             "version": "v2.1.0"
@@ -133,8 +133,8 @@
         "timeout": 5000,
         "$__mpe_code": {
             "position": {
-                "x": 1797,
-                "y": 694
+                "x": 1819,
+                "y": 676
             }
         }
     },
@@ -1041,6 +1041,7 @@
             }
         },
         "post_delay": 1500,
+        "timeout": 10000,
         "next": [
             "GetAllrewards",
             "ExChange100_1",
@@ -1048,10 +1049,13 @@
             "RollTheDice",
             "GetAllrewards2"
         ],
+        "on_error": [
+            "EVENTSWIPE"
+        ],
         "$__mpe_code": {
             "position": {
-                "x": -489,
-                "y": 393
+                "x": -158,
+                "y": 395
             }
         }
     },
