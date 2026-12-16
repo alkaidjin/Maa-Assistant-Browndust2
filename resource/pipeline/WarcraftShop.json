@@ -3,51 +3,17 @@
         "$__mpe_code": {
             "prefix": "",
             "coordinateMode": "absolute-v1",
-            "lastSyncTime": 1796370789290,
+            "lastSyncTime": 1797416648520,
             "isModifiedExternally": false,
             "isDeleted": false,
             "filePath": "F:\\MABd2v26.09.5\\resource\\pipeline\\WarcraftShop.json",
             "savedViewport": {
-                "x": -2294,
-                "y": 77,
-                "zoom": 0.61
+                "x": -996,
+                "y": 242,
+                "zoom": 0.3
             },
             "filename": "WarcraftShop",
             "version": "v2.1.0"
-        }
-    },
-    "已购买过强化材料": {
-        "recognition": {
-            "type": "TemplateMatch",
-            "param": {
-                "roi": [
-                    921,
-                    197,
-                    44,
-                    49
-                ],
-                "template": [
-                    "SHOP/closebuy.png"
-                ],
-                "threshold": [
-                    0.8
-                ],
-                "order_by": "Score"
-            }
-        },
-        "action": {
-            "type": "Click"
-        },
-        "post_delay": 1500,
-        "next": [
-            "已购买过强化材料",
-            "WarcraftShopBuyLoop"
-        ],
-        "$__mpe_code": {
-            "position": {
-                "x": 5044,
-                "y": 602
-            }
         }
     },
     "$__mpe_external_StartGame_WarcraftShop": {
@@ -1227,70 +1193,6 @@
             }
         }
     },
-    "减少3个强化材料": {
-        "max_hit": 5,
-        "action": {
-            "type": "Click",
-            "param": {
-                "target": [
-                    350,
-                    444,
-                    1,
-                    1
-                ]
-            }
-        },
-        "post_delay": 1500,
-        "timeout": 10000,
-        "next": [
-            "27检查点",
-            "减少3个强化材料"
-        ],
-        "on_error": [
-            "WarcraftShopBuyLoop"
-        ],
-        "$__mpe_code": {
-            "position": {
-                "x": 5312,
-                "y": 361
-            }
-        }
-    },
-    "添加30个强化材料": {
-        "max_hit": 5,
-        "recognition": {
-            "type": "OCR",
-            "param": {
-                "roi": [
-                    507,
-                    468,
-                    37,
-                    25
-                ],
-                "expected": [
-                    "10"
-                ]
-            }
-        },
-        "action": {
-            "type": "Click"
-        },
-        "post_delay": 1500,
-        "timeout": 10000,
-        "next": [
-            "30检查点",
-            "添加30个强化材料"
-        ],
-        "on_error": [
-            "已购买过强化材料"
-        ],
-        "$__mpe_code": {
-            "position": {
-                "x": 4777,
-                "y": 352
-            }
-        }
-    },
     "购买UR魔兽武器": {
         "max_hit": 1,
         "recognition": {
@@ -1329,13 +1231,14 @@
             "type": "OCR",
             "param": {
                 "roi": [
-                    163,
-                    190,
-                    1018,
-                    243
+                    497,
+                    182,
+                    671,
+                    81
                 ],
                 "expected": [
-                    "各账号限量45次"
+                    "各账号限量45次",
+                    "限量45次"
                 ],
                 "threshold": 0.9,
                 "order_by": "Area"
@@ -1346,64 +1249,12 @@
         },
         "post_delay": 6000,
         "next": [
-            "添加30个强化材料"
+            "SetBuyMax_MS_1"
         ],
         "$__mpe_code": {
             "position": {
-                "x": 4501,
-                "y": 352
-            }
-        }
-    },
-    "30检查点": {
-        "recognition": {
-            "type": "OCR",
-            "param": {
-                "roi": [
-                    433,
-                    401,
-                    38,
-                    20
-                ],
-                "expected": [
-                    "30个"
-                ],
-                "threshold": 0.9
-            }
-        },
-        "next": [
-            "减少3个强化材料"
-        ],
-        "$__mpe_code": {
-            "position": {
-                "x": 5044,
-                "y": 342
-            }
-        }
-    },
-    "27检查点": {
-        "recognition": {
-            "type": "OCR",
-            "param": {
-                "roi": [
-                    433,
-                    401,
-                    38,
-                    20
-                ],
-                "expected": [
-                    "27个"
-                ],
-                "threshold": 0.9
-            }
-        },
-        "next": [
-            "BuyIt_MS_1"
-        ],
-        "$__mpe_code": {
-            "position": {
-                "x": 5576,
-                "y": 353
+                "x": 4707,
+                "y": 347
             }
         }
     }
