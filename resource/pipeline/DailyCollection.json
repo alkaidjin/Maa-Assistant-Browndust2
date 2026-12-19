@@ -3,14 +3,14 @@
         "$__mpe_code": {
             "prefix": "",
             "coordinateMode": "absolute-v1",
-            "lastSyncTime": 1796480729363,
+            "lastSyncTime": 1797593683269,
             "isModifiedExternally": false,
             "isDeleted": false,
             "filePath": "F:\\MABd2v26.09.5\\resource\\pipeline\\DailyCollection.json",
             "savedViewport": {
-                "x": -6421,
-                "y": 161,
-                "zoom": 1.04
+                "x": -4367,
+                "y": 209,
+                "zoom": 0.79
             },
             "filename": "DailyCollection",
             "version": "v2.1.0"
@@ -615,6 +615,32 @@
             }
         }
     },
+    "狩猎完成检查点": {
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "roi": [
+                    1148,
+                    77,
+                    56,
+                    296
+                ],
+                "template": [
+                    "Mission/Compete.png"
+                ]
+            }
+        },
+        "post_delay": 3000,
+        "next": [
+            "一键进行"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 6272,
+                "y": 294
+            }
+        }
+    },
     "确认史莱姆极难": {
         "recognition": {
             "type": "OCR",
@@ -951,9 +977,9 @@
             "param": {
                 "roi": [
                     1050,
-                    349,
+                    180,
                     60,
-                    20
+                    190
                 ],
                 "expected": [
                     "MAX"
@@ -1281,32 +1307,6 @@
             "position": {
                 "x": 5351,
                 "y": 502
-            }
-        }
-    },
-    "狩猎完成检查点": {
-        "recognition": {
-            "type": "TemplateMatch",
-            "param": {
-                "roi": [
-                    1148,
-                    77,
-                    56,
-                    296
-                ],
-                "template": [
-                    "Mission/Compete.png"
-                ]
-            }
-        },
-        "post_delay": 3000,
-        "next": [
-            "一键进行"
-        ],
-        "$__mpe_code": {
-            "position": {
-                "x": 6272,
-                "y": 294
             }
         }
     }

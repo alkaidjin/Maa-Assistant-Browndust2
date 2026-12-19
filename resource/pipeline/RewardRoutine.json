@@ -3,14 +3,14 @@
         "$__mpe_code": {
             "prefix": "",
             "coordinateMode": "absolute-v1",
-            "lastSyncTime": 1797159450027,
+            "lastSyncTime": 1797678541027,
             "isModifiedExternally": false,
             "isDeleted": false,
             "filePath": "F:\\MABd2v26.09.5\\resource\\pipeline\\RewardRoutine.json",
             "savedViewport": {
-                "x": 587,
-                "y": 54,
-                "zoom": 0.36
+                "x": -1977,
+                "y": -680,
+                "zoom": 0.8
             },
             "filename": "RewardRoutine",
             "version": "v2.1.0"
@@ -19,8 +19,8 @@
     "$__mpe_external_StartGame_RewardRoutine": {
         "$__mpe_code": {
             "position": {
-                "x": 2161,
-                "y": 578
+                "x": 3785,
+                "y": 966
             }
         }
     },
@@ -1061,7 +1061,7 @@
     },
     "活动奖励领取完成": {
         "next": [
-            "StartGame"
+            "付费商店"
         ],
         "$__mpe_code": {
             "position": {
@@ -1139,6 +1139,188 @@
             "position": {
                 "x": 3731,
                 "y": 488
+            }
+        }
+    },
+    "付费商店": {
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "roi": [
+                    740,
+                    630,
+                    20,
+                    20
+                ],
+                "template": [
+                    "NOFREESHOP.png"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_delay": 3000,
+        "next": [
+            "付费商店",
+            "礼包页"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 1923,
+                "y": 1234
+            }
+        }
+    },
+    "礼包页": {
+        "max_hit": 3,
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "roi": [
+                    120,
+                    140,
+                    20,
+                    20
+                ],
+                "template": [
+                    "LIBAO.png"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "next": [
+            "常规礼包"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 2198,
+                "y": 1234
+            }
+        }
+    },
+    "常规礼包": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    158,
+                    140,
+                    67,
+                    29
+                ],
+                "expected": [
+                    "常规礼包",
+                    "常规"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "repeat": 2,
+        "repeat_delay": 1000,
+        "next": [
+            "礼包页",
+            "检查免费钻石礼包"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 2471,
+                "y": 1226
+            }
+        }
+    },
+    "检查免费钻石礼包": {
+        "max_hit": 4,
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    500,
+                    205,
+                    600,
+                    28
+                ],
+                "expected": [
+                    "免费钻石礼包",
+                    "免费钻石"
+                ],
+                "order_by": "Area"
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_delay": 3000,
+        "next": [
+            "购买礼包",
+            "检查免费钻石礼包"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 2758,
+                "y": 1224
+            }
+        }
+    },
+    "购买礼包": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    683,
+                    448,
+                    55,
+                    47
+                ],
+                "expected": [
+                    "购买"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "next": [
+            "购买完成确认"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 3057,
+                "y": 1248
+            }
+        }
+    },
+    "购买完成确认": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    670,
+                    372,
+                    54,
+                    49
+                ],
+                "expected": [
+                    "确认"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_delay": 3000,
+        "next": [
+            "检查免费钻石礼包",
+            "StartGame"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 3355,
+                "y": 1220
             }
         }
     }

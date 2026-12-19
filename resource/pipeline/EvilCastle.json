@@ -3,14 +3,14 @@
         "$__mpe_code": {
             "prefix": "",
             "coordinateMode": "absolute-v1",
-            "lastSyncTime": 1797159580049,
+            "lastSyncTime": 1797677332593,
             "isModifiedExternally": false,
             "isDeleted": false,
             "filePath": "F:\\MABd2v26.09.5\\resource\\pipeline\\EvilCastle.json",
             "savedViewport": {
-                "x": -463,
-                "y": -1502,
-                "zoom": 0.47
+                "x": -971,
+                "y": -3880,
+                "zoom": 1.06
             },
             "filename": "EvilCastle",
             "version": "v2.1.0"
@@ -713,26 +713,24 @@
             "type": "OCR",
             "param": {
                 "roi": [
-                    163,
-                    230,
-                    177,
-                    140
+                    260,
+                    75,
+                    80,
+                    380
                 ],
                 "expected": [
-                    "救赎之塔",
-                    "救赎",
-                    "之塔"
+                    "救赎之塔"
                 ]
             }
         },
         "action": {
             "type": "Click",
             "param": {
-                "target": [
-                    1147,
-                    262,
-                    1,
-                    1
+                "target_offset": [
+                    886,
+                    26,
+                    -68,
+                    -20
                 ]
             }
         },

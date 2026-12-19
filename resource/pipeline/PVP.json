@@ -3,14 +3,14 @@
         "$__mpe_code": {
             "prefix": "",
             "coordinateMode": "absolute-v1",
-            "lastSyncTime": 1797418504271,
+            "lastSyncTime": 1797677508716,
             "isModifiedExternally": false,
             "isDeleted": false,
             "filePath": "F:\\MABd2v26.09.5\\resource\\pipeline\\PVP.json",
             "savedViewport": {
-                "x": -2716,
-                "y": 35,
-                "zoom": 0.91
+                "x": 369,
+                "y": 218,
+                "zoom": 0.8
             },
             "filename": "PVP",
             "version": "v2.1.0"
@@ -243,7 +243,7 @@
                 "roi": [
                     525,
                     145,
-                    80,
+                    280,
                     30
                 ],
                 "template": "PVP/Word.png",
@@ -273,7 +273,7 @@
                     835,
                     260,
                     70,
-                    35
+                    60
                 ],
                 "template": "PVP/FreeYes.png",
                 "threshold": 0.9
@@ -514,6 +514,47 @@
             }
         }
     },
+    "PVP_PVP": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    190,
+                    70,
+                    100,
+                    400
+                ],
+                "expected": [
+                    "镜中之战"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click",
+            "param": {
+                "target_offset": [
+                    954,
+                    22,
+                    -72,
+                    -16
+                ]
+            }
+        },
+        "next": [
+            "PVP_PVP",
+            "PVPWaiting",
+            "SeasonReward",
+            "CorrectFirst",
+            "GetDaily_1",
+            "MovePVP"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 355,
+                "y": 124
+            }
+        }
+    },
     "Quit": {
         "recognition": {
             "type": "TemplateMatch",
@@ -590,7 +631,7 @@
                     835,
                     260,
                     70,
-                    35
+                    60
                 ],
                 "template": "PVP/FreeNo.png",
                 "threshold": 0.5
@@ -804,6 +845,33 @@
             }
         }
     },
+    "每日结算页检查点_PVP": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    188,
+                    21,
+                    89,
+                    26
+                ],
+                "expected": [
+                    "每日结算",
+                    "每日",
+                    "结算"
+                ]
+            }
+        },
+        "next": [
+            "点击挑战玩法页_PVP"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": -202,
+                "y": 135
+            }
+        }
+    },
     "消耗MIN": {
         "recognition": {
             "type": "OCR",
@@ -831,107 +899,6 @@
             "position": {
                 "x": 3033,
                 "y": 108
-            }
-        }
-    },
-    "鸡尾酒倍数": {
-        "recognition": {
-            "type": "TemplateMatch",
-            "param": {
-                "template": [
-                    "PVP/jiweijiu.png"
-                ],
-                "threshold": [
-                    0.8
-                ]
-            }
-        },
-        "action": {
-            "type": "Click",
-            "param": {
-                "target": [
-                    846,
-                    231,
-                    11,
-                    5
-                ]
-            }
-        },
-        "next": [
-            "消耗MIN"
-        ],
-        "$__mpe_code": {
-            "position": {
-                "x": 2783,
-                "y": 110
-            }
-        }
-    },
-    "PVP_PVP": {
-        "recognition": {
-            "type": "OCR",
-            "param": {
-                "roi": [
-                    177,
-                    75,
-                    105,
-                    40
-                ],
-                "expected": [
-                    "镜中之战"
-                ]
-            }
-        },
-        "action": {
-            "type": "Click",
-            "param": {
-                "target": [
-                    1143,
-                    104,
-                    1,
-                    1
-                ]
-            }
-        },
-        "next": [
-            "PVP_PVP",
-            "PVPWaiting",
-            "SeasonReward",
-            "CorrectFirst",
-            "GetDaily_1",
-            "MovePVP"
-        ],
-        "$__mpe_code": {
-            "position": {
-                "x": 355,
-                "y": 124
-            }
-        }
-    },
-    "每日结算页检查点_PVP": {
-        "recognition": {
-            "type": "OCR",
-            "param": {
-                "roi": [
-                    188,
-                    21,
-                    89,
-                    26
-                ],
-                "expected": [
-                    "每日结算",
-                    "每日",
-                    "结算"
-                ]
-            }
-        },
-        "next": [
-            "点击挑战玩法页_PVP"
-        ],
-        "$__mpe_code": {
-            "position": {
-                "x": -202,
-                "y": 135
             }
         }
     },
@@ -997,6 +964,39 @@
             "position": {
                 "x": -456,
                 "y": 136
+            }
+        }
+    },
+    "鸡尾酒倍数": {
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "template": [
+                    "PVP/jiweijiu.png"
+                ],
+                "threshold": [
+                    0.8
+                ]
+            }
+        },
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    846,
+                    231,
+                    11,
+                    5
+                ]
+            }
+        },
+        "next": [
+            "消耗MIN"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 2783,
+                "y": 110
             }
         }
     }
