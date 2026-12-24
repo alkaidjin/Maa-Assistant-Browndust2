@@ -3,14 +3,14 @@
         "$__mpe_code": {
             "prefix": "",
             "coordinateMode": "absolute-v1",
-            "lastSyncTime": 1798112940723,
+            "lastSyncTime": 1798113304897,
             "isModifiedExternally": false,
             "isDeleted": false,
             "filePath": "F:\\MABd2v26.09.5\\resource\\pipeline\\PVP.json",
             "savedViewport": {
-                "x": -2274,
-                "y": 171,
-                "zoom": 0.7
+                "x": -3199,
+                "y": 379,
+                "zoom": 0.92
             },
             "filename": "PVP",
             "version": "v2.1.0"
@@ -1053,10 +1053,10 @@
             "type": "TemplateMatch",
             "param": {
                 "roi": [
-                    0,
-                    0,
-                    0,
-                    0
+                    844,
+                    274,
+                    48,
+                    35
                 ],
                 "template": [
                     "PVP/FreeYes.png"
