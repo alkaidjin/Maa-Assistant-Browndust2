@@ -3,14 +3,14 @@
         "$__mpe_code": {
             "prefix": "",
             "coordinateMode": "absolute-v1",
-            "lastSyncTime": 1797677508716,
+            "lastSyncTime": 1798112940723,
             "isModifiedExternally": false,
             "isDeleted": false,
             "filePath": "F:\\MABd2v26.09.5\\resource\\pipeline\\PVP.json",
             "savedViewport": {
-                "x": 369,
-                "y": 218,
-                "zoom": 0.8
+                "x": -2274,
+                "y": 171,
+                "zoom": 0.7
             },
             "filename": "PVP",
             "version": "v2.1.0"
@@ -270,10 +270,10 @@
             "type": "TemplateMatch",
             "param": {
                 "roi": [
-                    835,
-                    260,
-                    70,
-                    60
+                    843,
+                    175,
+                    48,
+                    31
                 ],
                 "template": "PVP/FreeYes.png",
                 "threshold": 0.9
@@ -628,17 +628,25 @@
             "type": "TemplateMatch",
             "param": {
                 "roi": [
-                    835,
-                    260,
-                    70,
-                    60
+                    843,
+                    175,
+                    48,
+                    31
                 ],
                 "template": "PVP/FreeNo.png",
                 "threshold": 0.5
             }
         },
         "action": {
-            "type": "Click"
+            "type": "Click",
+            "param": {
+                "target": [
+                    868,
+                    190,
+                    1,
+                    1
+                ]
+            }
         },
         "post_delay": 1500,
         "next": [
@@ -672,15 +680,16 @@
         "action": {
             "type": "Click"
         },
-        "post_delay": 1500,
+        "repeat": 2,
+        "repeat_delay": 1500,
         "next": [
-            "PVPBegin",
-            "SetMax"
+            "自动跳过战斗OFF",
+            "自动跳过战斗ON"
         ],
         "$__mpe_code": {
             "position": {
-                "x": 3820,
-                "y": 94
+                "x": 3649,
+                "y": 22
             }
         }
     },
@@ -840,8 +849,8 @@
         ],
         "$__mpe_code": {
             "position": {
-                "x": 3553,
-                "y": 108
+                "x": 3391,
+                "y": 75
             }
         }
     },
@@ -997,6 +1006,72 @@
             "position": {
                 "x": 2783,
                 "y": 110
+            }
+        }
+    },
+    "自动跳过战斗OFF": {
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "roi": [
+                    844,
+                    274,
+                    48,
+                    35
+                ],
+                "template": [
+                    "PVP/FreeNo.png"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    866,
+                    290,
+                    1,
+                    1
+                ]
+            }
+        },
+        "post_delay": 1500,
+        "next": [
+            "自动跳过战斗ON",
+            "自动跳过战斗OFF"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 3923,
+                "y": -268
+            }
+        }
+    },
+    "自动跳过战斗ON": {
+        "max_hit": 2,
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "roi": [
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                "template": [
+                    "PVP/FreeYes.png"
+                ]
+            }
+        },
+        "post_delay": 1500,
+        "next": [
+            "PVPBegin",
+            "自动跳过战斗ON"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 4183,
+                "y": -9
             }
         }
     }

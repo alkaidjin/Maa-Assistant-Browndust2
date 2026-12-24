@@ -3,17 +3,58 @@
         "$__mpe_code": {
             "prefix": "",
             "coordinateMode": "absolute-v1",
-            "lastSyncTime": 1797678541027,
+            "lastSyncTime": 1797854095124,
             "isModifiedExternally": false,
             "isDeleted": false,
             "filePath": "F:\\MABd2v26.09.5\\resource\\pipeline\\RewardRoutine.json",
             "savedViewport": {
-                "x": -1977,
-                "y": -680,
-                "zoom": 0.8
+                "x": -2436,
+                "y": 232,
+                "zoom": 0.92
             },
             "filename": "RewardRoutine",
             "version": "v2.1.0"
+        }
+    },
+    "ToPassport5": {
+        "max_hit": 1,
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    284,
+                    497,
+                    66,
+                    39
+                ],
+                "expected": [
+                    "角色通行证",
+                    "通行证"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    280,
+                    494,
+                    1,
+                    1
+                ]
+            }
+        },
+        "repeat": 2,
+        "repeat_delay": 1000,
+        "next": [
+            "[JumpBack]解锁1000钻档位奖励_1",
+            "PassportClick1"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 3853,
+                "y": -7
+            }
         }
     },
     "$__mpe_external_StartGame_RewardRoutine": {
@@ -529,6 +570,7 @@
             "ToPassport2",
             "ToPassport3",
             "ToPassport4",
+            "ToPassport5",
             "通行证领取完成节点",
             "StartMail"
         ],
@@ -568,6 +610,7 @@
             "ToPassport2",
             "ToPassport3",
             "ToPassport4",
+            "ToPassport5",
             "通行证领取完成节点",
             "StartMail"
         ],
@@ -1223,13 +1266,13 @@
         "repeat": 2,
         "repeat_delay": 1000,
         "next": [
-            "礼包页",
-            "检查免费钻石礼包"
+            "检查免费钻石礼包",
+            "礼包页"
         ],
         "$__mpe_code": {
             "position": {
-                "x": 2471,
-                "y": 1226
+                "x": 2466,
+                "y": 1270
             }
         }
     },
@@ -1261,8 +1304,8 @@
         ],
         "$__mpe_code": {
             "position": {
-                "x": 2758,
-                "y": 1224
+                "x": 2749,
+                "y": 1265
             }
         }
     },
