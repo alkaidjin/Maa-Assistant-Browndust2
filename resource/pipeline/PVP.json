@@ -3,14 +3,14 @@
         "$__mpe_code": {
             "prefix": "",
             "coordinateMode": "absolute-v1",
-            "lastSyncTime": 1798113304897,
+            "lastSyncTime": 1798370060367,
             "isModifiedExternally": false,
             "isDeleted": false,
             "filePath": "F:\\MABd2v26.09.5\\resource\\pipeline\\PVP.json",
             "savedViewport": {
-                "x": -3199,
-                "y": 379,
-                "zoom": 0.92
+                "x": -1558,
+                "y": 0,
+                "zoom": 0.61
             },
             "filename": "PVP",
             "version": "v2.1.0"
@@ -167,6 +167,7 @@
         "post_delay": 1500,
         "next": [
             "SetFree",
+            "FreeYes",
             "ClickAuto"
         ],
         "$__mpe_code": {
@@ -289,8 +290,8 @@
         ],
         "$__mpe_code": {
             "position": {
-                "x": 2786,
-                "y": 463
+                "x": 2787,
+                "y": 443
             }
         }
     },
@@ -656,8 +657,8 @@
         ],
         "$__mpe_code": {
             "position": {
-                "x": 2500,
-                "y": 528
+                "x": 2497,
+                "y": 544
             }
         }
     },
@@ -936,6 +937,72 @@
             }
         }
     },
+    "自动跳过战斗OFF": {
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "roi": [
+                    844,
+                    274,
+                    48,
+                    35
+                ],
+                "template": [
+                    "PVP/FreeNo.png"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    866,
+                    290,
+                    1,
+                    1
+                ]
+            }
+        },
+        "post_delay": 1500,
+        "next": [
+            "自动跳过战斗ON",
+            "自动跳过战斗OFF"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 3923,
+                "y": -268
+            }
+        }
+    },
+    "自动跳过战斗ON": {
+        "max_hit": 2,
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "roi": [
+                    844,
+                    274,
+                    48,
+                    35
+                ],
+                "template": [
+                    "PVP/FreeYes.png"
+                ]
+            }
+        },
+        "post_delay": 1500,
+        "next": [
+            "PVPBegin",
+            "自动跳过战斗ON"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 4183,
+                "y": -9
+            }
+        }
+    },
     "进入每日结算_PVP": {
         "recognition": {
             "type": "OCR",
@@ -1006,72 +1073,6 @@
             "position": {
                 "x": 2783,
                 "y": 110
-            }
-        }
-    },
-    "自动跳过战斗OFF": {
-        "recognition": {
-            "type": "TemplateMatch",
-            "param": {
-                "roi": [
-                    844,
-                    274,
-                    48,
-                    35
-                ],
-                "template": [
-                    "PVP/FreeNo.png"
-                ]
-            }
-        },
-        "action": {
-            "type": "Click",
-            "param": {
-                "target": [
-                    866,
-                    290,
-                    1,
-                    1
-                ]
-            }
-        },
-        "post_delay": 1500,
-        "next": [
-            "自动跳过战斗ON",
-            "自动跳过战斗OFF"
-        ],
-        "$__mpe_code": {
-            "position": {
-                "x": 3923,
-                "y": -268
-            }
-        }
-    },
-    "自动跳过战斗ON": {
-        "max_hit": 2,
-        "recognition": {
-            "type": "TemplateMatch",
-            "param": {
-                "roi": [
-                    844,
-                    274,
-                    48,
-                    35
-                ],
-                "template": [
-                    "PVP/FreeYes.png"
-                ]
-            }
-        },
-        "post_delay": 1500,
-        "next": [
-            "PVPBegin",
-            "自动跳过战斗ON"
-        ],
-        "$__mpe_code": {
-            "position": {
-                "x": 4183,
-                "y": -9
             }
         }
     }
