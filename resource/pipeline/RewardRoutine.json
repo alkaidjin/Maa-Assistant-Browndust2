@@ -3,14 +3,14 @@
         "$__mpe_code": {
             "prefix": "",
             "coordinateMode": "absolute-v1",
-            "lastSyncTime": 1798370602846,
+            "lastSyncTime": 1798717688721,
             "isModifiedExternally": false,
             "isDeleted": false,
             "filePath": "F:\\MABd2v26.09.5\\resource\\pipeline\\RewardRoutine.json",
             "savedViewport": {
-                "x": -1327,
-                "y": -587,
-                "zoom": 0.92
+                "x": -2064,
+                "y": 293,
+                "zoom": 0.8
             },
             "filename": "RewardRoutine",
             "version": "v2.1.0"
@@ -19,8 +19,8 @@
     "$__mpe_external_StartGame_RewardRoutine": {
         "$__mpe_code": {
             "position": {
-                "x": 2407,
-                "y": 943
+                "x": 2324,
+                "y": 629
             }
         }
     },
@@ -366,6 +366,33 @@
             "position": {
                 "x": 757,
                 "y": 474
+            }
+        }
+    },
+    "GoBack3": {
+        "max_hit": 2,
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "roi": [
+                    60,
+                    0,
+                    85,
+                    60
+                ],
+                "template": "StartGame/Back.png",
+                "threshold": 0.5
+            }
+        },
+        "pre_delay": 500,
+        "action": {
+            "type": "Click"
+        },
+        "post_delay": 1500,
+        "$__mpe_code": {
+            "position": {
+                "x": 1899,
+                "y": 510
             }
         }
     },
@@ -778,13 +805,13 @@
     },
     "StartPassport": {
         "next": [
-            "EnterPassport",
+            "我的小屋",
             "[JumpBack]StartGame"
         ],
         "$__mpe_code": {
             "position": {
-                "x": 1513,
-                "y": -71
+                "x": 968,
+                "y": -189
             }
         }
     },
@@ -852,8 +879,9 @@
                     22
                 ],
                 "expected": [
-                    "赛季通行证",
-                    "角色通行证"
+                    "赛季",
+                    "通行证",
+                    "角色"
                 ]
             }
         },
@@ -1115,6 +1143,47 @@
             }
         }
     },
+    "我的小屋": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    67,
+                    105,
+                    87,
+                    53
+                ],
+                "expected": [
+                    "我的小屋",
+                    "我的",
+                    "小屋"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    110,
+                    108,
+                    1,
+                    1
+                ]
+            }
+        },
+        "repeat": 2,
+        "repeat_delay": 500,
+        "next": [
+            "EnterPassport",
+            "[JumpBack]StartGame"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 1412,
+                "y": -158
+            }
+        }
+    },
     "检查免费钻石礼包": {
         "max_hit": 4,
         "recognition": {
@@ -1369,33 +1438,6 @@
             "position": {
                 "x": 3731,
                 "y": 488
-            }
-        }
-    },
-    "GoBack3": {
-        "max_hit": 2,
-        "recognition": {
-            "type": "TemplateMatch",
-            "param": {
-                "roi": [
-                    60,
-                    0,
-                    85,
-                    60
-                ],
-                "template": "StartGame/Back.png",
-                "threshold": 0.5
-            }
-        },
-        "pre_delay": 500,
-        "action": {
-            "type": "Click"
-        },
-        "post_delay": 1500,
-        "$__mpe_code": {
-            "position": {
-                "x": 1871,
-                "y": 954
             }
         }
     }

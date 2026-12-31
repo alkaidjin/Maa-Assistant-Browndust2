@@ -108,7 +108,7 @@
         "WarcraftShopBuyItems": {
             "type": "checkbox",
             "label": "购买商品",
-            "description": "勾选要购买的商品（可多选）\n注意：魔兽装备及其强化道具请自行购买！！！",
+            "description": "勾选要购买的商品（可多选）",
             "default_case": [
                 "WarcraftShopBuyGodTear",
                 "WarcraftShopBuyDrawCard",
